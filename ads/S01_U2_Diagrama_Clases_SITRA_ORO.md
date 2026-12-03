@@ -3,8 +3,8 @@
 
 **Curso:** Análisis y Diseño de Sistemas  
 **Tema:** Diagrama de clases UML  
-**Equipo:** 05 · `sitra-oro`  
-**Integrantes:** Helio Calisaya y Jhymel Nelio Figueroa Chambi
+**Docente:** Mg. Nélida Huamán Paco  
+**Estudiante / Autor:** Faijo Calisaya Helio Paul (Sustentación Individual)
 
 ## Propósito
 

@@ -1,0 +1,237 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B4522F88-D946-0826-4850-5FDE6042498A" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="MAYORISTA_CAJA_MOVIMIENTOS">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>MAYORISTA_CAJA_MOVIMIENTOS</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_MOVIMIENTO" id="54DBD7CA-5B12-9FFF-4E89-62E42CBB853A">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>ID_MOVIMIENTO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="FECHA" id="7D30A576-6033-8546-FBA4-137939F07923">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>FECHA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MONEDA" id="D282A861-8FEE-F908-55E4-6D4B7B6E0F75">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>MONEDA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<constraintName>CK_CAJA_MONEDA</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>3 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;PEN&apos;" description=""/>
+<valueDef value="&apos;USD&apos;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>3 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO" id="A6090BB4-BEA1-4DF6-CBE0-9922A3066F62">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>TIPO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<constraintName>CK_CAJA_TIPO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>8 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;EGRESO&apos;" description=""/>
+<valueDef value="&apos;INGRESO&apos;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>8 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ORIGEN" id="2E895F35-3020-B439-5EAC-47BA103F612B">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>ORIGEN</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<constraintName>CK_CAJA_ORIGEN</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;ADELANTO&apos;" description=""/>
+<valueDef value="&apos;EXPORTADOR&apos;" description=""/>
+<valueDef value="&apos;MANUAL&apos;" description=""/>
+<valueDef value="&apos;PAGO_LOTE&apos;" description=""/>
+<valueDef value="&apos;SALDO_INICIAL&apos;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>15 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MONTO" id="05C6FBFF-7BA3-E2B3-610B-31F4BE9784E1">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>MONTO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<constraintName>CK_CAJA_MONTO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>16</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="MONTO &gt; 0"/>
+<implementationDef dbType="Oracle Database 21c" definition="MONTO &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,16,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CONCEPTO" id="A1983CDE-43B8-E4BE-1FE1-55F23A89DD78">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>CONCEPTO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_REFERENCIA" id="6A844294-E73A-DF49-E86F-C27DA78AF6C8">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>ID_REFERENCIA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ANULADO" id="B2C622D2-CBCA-49D4-575F-5D03CB2829E4">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>ANULADO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<defaultValue>FALSE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_CREACION" id="87AF316A-F8EF-47BA-3F34-DAD6D6BCE348">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>FECHA_CREACION</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<defaultValue>SYSTIMESTAMP</defaultValue>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="805E9E49-A72A-6F78-C105-2628665783DB" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="MAYORISTA_CAJA_MOVIMIENTOS_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008881</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="54DBD7CA-5B12-9FFF-4E89-62E42CBB853A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="03880C8B-4FD9-8DA5-91B8-A6745D60CCCF" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="IX_CAJA_FECHA">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>IX_CAJA_FECHA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7D30A576-6033-8546-FBA4-137939F07923"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="82EF8C0C-650F-D752-CA53-F960B567639E" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="IX_CAJA_REFERENCIA">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>IX_CAJA_REFERENCIA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2E895F35-3020-B439-5EAC-47BA103F612B"/>
+<colUsage columnID="6A844294-E73A-DF49-E86F-C27DA78AF6C8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_CAJA_ORIGEN_TIPO" directorySegmentName="seg_0" id="FB908CD6-3AE1-0089-9685-9C7248825917">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>CK_CAJA_ORIGEN_TIPO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<rule><![CDATA[
+        (ORIGEN IN ('SALDO_INICIAL', 'EXPORTADOR') AND TIPO = 'INGRESO') OR
+        (ORIGEN IN ('PAGO_LOTE', 'ADELANTO') AND TIPO = 'EGRESO') OR
+        ORIGEN = 'MANUAL']]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

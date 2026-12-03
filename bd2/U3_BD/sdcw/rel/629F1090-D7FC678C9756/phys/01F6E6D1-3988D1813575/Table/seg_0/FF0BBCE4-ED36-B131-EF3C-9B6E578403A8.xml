@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="COTIZACIONES_COLOR" directorySegmentName="seg_0" id="FF0BBCE4-ED36-B131-EF3C-9B6E578403A8">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<schemaObject>2D573E98-A508-5C16-22C7-B818E469FAC9</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>BEF9D7D3-200F-86A6-5F96-157238C69670</segment>
+<tableSpace>91C2FFAA-59CC-2BB9-641A-C3222E1AC15E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="ONZA_USD" id="6B5D21F1-5461-7D58-2EDA-A431F6D24095">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="COLOR" id="812A59B3-C2C5-AF46-0E17-841EA837FC1D">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_COTIZACION" id="9737098B-CD84-70DD-9B63-E0551A250FF4">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<autoIncrementDDL>IDENTITY_CLAUSE</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="LEY_PCT" id="A5B264AC-7857-A9CA-8419-6954BAD285FC">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="FECHA_PUBLICACION" id="C83128C7-7A40-7754-D57A-8B9D0DFDB23E">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="EXPORTACION_PCT" id="D0B80D75-D91F-8375-20E2-8C178B97BBAD">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PRECIO_GRAMO_PEN" id="E640C1B0-0FAF-F992-1D3C-618B41FBF838">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="DOLAR_PEN" id="FC76A88D-3D8B-493D-357B-F82D88859803">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="COTIZACIONES_COLOR_PK" id="87CA8209-94CF-88E7-5379-59CE445E4F12">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:31 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<schemaObject>2D573E98-A508-5C16-22C7-B818E469FAC9</schemaObject>
+<segment>2FA5CBF7-9F36-A8D6-55B3-438609C66AF2</segment>
+<tableSpace>4E7C878C-122E-8A65-A09F-D02F2D5C437A</tableSpace>
+<indexSegment>2FA5CBF7-9F36-A8D6-55B3-438609C66AF2</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

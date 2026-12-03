@@ -1,0 +1,214 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9A7D974D-AA6D-7940-AB8A-A7D2B0D7BAC9" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="SOL_ENTREGA_MINERO">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SOL_ENTREGA_MINERO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_SOLICITUD" id="0E90B333-2991-5BE5-35A9-89FB2AF0AF78">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>SOL_ENTREGA_MINERO</sourceObjSchema>
+<sourceObjName>ID_SOLICITUD</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_MINERO" id="3B9F98D4-8CA7-16B6-B2D9-B579D0965318">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>SOL_ENTREGA_MINERO</sourceObjSchema>
+<sourceObjName>ID_MINERO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="356E4EE8-F111-887D-D2B9-F1572BEC1207" referredColumn="ABC2D83E-3724-DCB9-468A-625EAE7081DA"/>
+</associations>
+</Column>
+<Column name="ID_CENTRO_ACOPIO" id="605D6B4F-F41A-9416-1253-F9DFBE11ACDC">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>SOL_ENTREGA_MINERO</sourceObjSchema>
+<sourceObjName>ID_CENTRO_ACOPIO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F0400366-8E84-C8A3-4B42-F6C091019DD2" referredColumn="21440BFC-901E-DFF7-D38E-2B080D50F892"/>
+</associations>
+</Column>
+<Column name="ESTADO" id="D9F95D31-498A-A159-BE58-9751C8AC76F0">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>SOL_ENTREGA_MINERO</sourceObjSchema>
+<sourceObjName>ESTADO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<constraintName>CK_SOL_ESTADO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;ACEPTADA&apos;" description=""/>
+<valueDef value="&apos;COMPRA_REGISTRADA&apos;" description=""/>
+<valueDef value="&apos;PENDIENTE&apos;" description=""/>
+</listOfValues>
+<defaultValue>&apos;PENDIENTE&apos;</defaultValue>
+<ownDataTypeParameters>20 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA" id="A9FDC04E-333C-114D-E752-387B4200C843">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>SOL_ENTREGA_MINERO</sourceObjSchema>
+<sourceObjName>FECHA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<defaultValue>SYSTIMESTAMP</defaultValue>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_COMPRA_G2" id="FA66FF91-1A97-0D2C-9200-9322ED56B027">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>SOL_ENTREGA_MINERO</sourceObjSchema>
+<sourceObjName>ID_COMPRA_G2</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="15F993C4-AAC8-7ADE-8A68-F5B1107E866E" referredColumn="EB1C62CC-24F0-B267-EFBE-2B10BBC9E0FD"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C7669D28-1A29-3A72-1FAD-7D9ABB10FC4D" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="SOL_ENTREGA_MINERO_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008825</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0E90B333-2991-5BE5-35A9-89FB2AF0AF78"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="793AE263-5F05-8A96-0CB3-EF7A8EBB3AC3" name="UQ_SOL_COMPRA">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UQ_SOL_COMPRA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:31 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FA66FF91-1A97-0D2C-9200-9322ED56B027"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EC4AB2EE-26B3-F1C7-EB99-4DB0919F24C4" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="IX_SOL_ENT_CENTRO">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>IX_SOL_ENT_CENTRO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="605D6B4F-F41A-9416-1253-F9DFBE11ACDC"/>
+<colUsage columnID="D9F95D31-498A-A159-BE58-9751C8AC76F0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="ACE16754-7D97-21A4-2EE5-3A34B41E5D75" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="IX_SOL_ENT_MINERO">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>IX_SOL_ENT_MINERO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3B9F98D4-8CA7-16B6-B2D9-B579D0965318"/>
+<colUsage columnID="605D6B4F-F41A-9416-1253-F9DFBE11ACDC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1EC70C89-A832-CA45-66C7-674C4E67A5A5" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="UQ_SOL_COMPRA">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UQ_SOL_COMPRA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FA66FF91-1A97-0D2C-9200-9322ED56B027"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E6520B4C-D2A4-9979-6BA6-18C00029FC8F" name="FK_SOL_COMPRA">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FA66FF91-1A97-0D2C-9200-9322ED56B027"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AC227097-6505-A018-B0EC-4D8A3C54069A" name="SYS_C008827">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3B9F98D4-8CA7-16B6-B2D9-B579D0965318"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="083048B6-415A-64A9-CA63-1FADE84E3F34" name="SYS_C008828">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="605D6B4F-F41A-9416-1253-F9DFBE11ACDC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

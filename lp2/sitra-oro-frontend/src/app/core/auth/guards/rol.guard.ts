@@ -7,12 +7,12 @@ import { AuthService, RolSitra } from '../auth.service';
  * 1. Factoría explícita: canActivate: [rolGuard('G1_MAYORISTA')]
  * 2. Desde route.data: canActivate: [rolGuard], data: { roles: ['G2_ACOPIADOR'] }
  */
-export function rolGuard(...args: unknown[]): CanActivateFn {
+export function rolGuard(...args: unknown[]): any {
   // Caso 1: Angular lo invoca directamente como canActivate: [rolGuard] pasándole (route, state)
   if (args.length >= 2 && typeof args[0] === 'object' && args[0] !== null && 'routeConfig' in args[0]) {
     const route = args[0] as ActivatedRouteSnapshot;
     const state = args[1] as RouterStateSnapshot;
-    return () => verificarRol(route.data?.['roles'] as RolSitra[] | undefined, state?.url);
+    return verificarRol(route.data?.['roles'] as RolSitra[] | undefined, state?.url);
   }
 
   // Caso 2: Se usa como factoría: rolGuard('G1_MAYORISTA', ...)

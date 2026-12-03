@@ -1,0 +1,147 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9D372D7F-40C2-334B-9D17-FCCDE84D6514" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="PARAMETROS_SISTEMA">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>PARAMETROS_SISTEMA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_PARAMETRO" id="3CDA507F-31A5-B5A1-D8F1-1A0214AC40CE">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>PARAMETROS_SISTEMA</sourceObjSchema>
+<sourceObjName>ID_PARAMETRO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="FECHA" id="D8F07809-8B9B-5D93-F5C8-30366BFEAE46">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>PARAMETROS_SISTEMA</sourceObjSchema>
+<sourceObjName>FECHA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PRECIO_DIARIO_GRAMO_PEN" id="179E6577-0320-EB73-0471-3CA82D66F193">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>PARAMETROS_SISTEMA</sourceObjSchema>
+<sourceObjName>PRECIO_DIARIO_GRAMO_PEN</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PORCENTAJE_MERMA_EST" id="FE770747-D19B-4A0B-1D41-2E195F6B3F8A">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>PARAMETROS_SISTEMA</sourceObjSchema>
+<sourceObjName>PORCENTAJE_MERMA_EST</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<defaultValue>5.00</defaultValue>
+<ownDataTypeParameters>,5,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COTIZACION_ONZA_USD" id="B5843ADE-1287-82BB-620B-573CDE2D087D">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>PARAMETROS_SISTEMA</sourceObjSchema>
+<sourceObjName>COTIZACION_ONZA_USD</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO_CAMBIO_USD_PEN" id="184881DE-C514-6215-815F-1DDEC27C767F">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>PARAMETROS_SISTEMA</sourceObjSchema>
+<sourceObjName>TIPO_CAMBIO_USD_PEN</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>4</dataTypeScale>
+<ownDataTypeParameters>,6,4</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ESTADO" id="4573D33E-AAF7-BE6F-C97E-B0BAA0964BEA">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>PARAMETROS_SISTEMA</sourceObjSchema>
+<sourceObjName>ESTADO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<constraintName>SYS_C008662</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;ACTIVO&apos;" description=""/>
+<valueDef value="&apos;INACTIVO&apos;" description=""/>
+</listOfValues>
+<defaultValue>&apos;ACTIVO&apos;</defaultValue>
+<ownDataTypeParameters>10 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0D322AB2-6E6B-DB5E-3402-344EAF25A952" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="PARAMETROS_SISTEMA_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008663</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3CDA507F-31A5-B5A1-D8F1-1A0214AC40CE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

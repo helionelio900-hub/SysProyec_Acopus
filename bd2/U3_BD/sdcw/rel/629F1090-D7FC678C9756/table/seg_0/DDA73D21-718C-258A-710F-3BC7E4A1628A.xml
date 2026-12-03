@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="DDA73D21-718C-258A-710F-3BC7E4A1628A" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="LOTES_EXPORTACION">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>LOTES_EXPORTACION</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_LOTE" id="8DA1B2A4-509F-8A34-ECF2-20DC619BAF4B">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>LOTES_EXPORTACION</sourceObjSchema>
+<sourceObjName>ID_LOTE</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="ESTADO" id="5F6F33AD-9A04-F9D6-7031-FE9F3843264D">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>LOTES_EXPORTACION</sourceObjSchema>
+<sourceObjName>ESTADO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<constraintName>SYS_C008755</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;BORRADOR&apos;" description=""/>
+<valueDef value="&apos;PREPARADO&apos;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA" id="4D975FF7-87DB-868C-1FC2-1092622DB965">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>LOTES_EXPORTACION</sourceObjSchema>
+<sourceObjName>FECHA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_CREACION" id="F2325F5F-B51B-8AB6-DB65-2799A0059A72">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>LOTES_EXPORTACION</sourceObjSchema>
+<sourceObjName>FECHA_CREACION</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_PREPARACION" id="EE520848-A8A9-87F9-C713-C9AF6CD064C0">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>LOTES_EXPORTACION</sourceObjSchema>
+<sourceObjName>FECHA_PREPARACION</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C44EE1B4-354E-3850-D306-29C330DD4DF7" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="LOTES_EXPORTACION_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008756</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8DA1B2A4-509F-8A34-ECF2-20DC619BAF4B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

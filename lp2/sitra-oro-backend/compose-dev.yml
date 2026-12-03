@@ -45,6 +45,7 @@ services:
     container_name: sitra-oro-redis-dev
     restart: unless-stopped
     ports:
+      - "6379:6379"
       - "36379:6379"
 
   keycloak:

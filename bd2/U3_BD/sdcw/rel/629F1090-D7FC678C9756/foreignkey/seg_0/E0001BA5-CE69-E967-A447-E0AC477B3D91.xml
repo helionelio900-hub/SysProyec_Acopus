@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E0001BA5-CE69-E967-A447-E0AC477B3D91" containerWithKeyObject="F745FBF3-9A0B-50A6-EF6A-FC8F38D69F15" localFKIndex="3190D538-169E-1CB4-91F4-52EF6DEFF253" name="FK_RAC_DESTINO">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>FK_RAC_DESTINO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<referredTableLongName>BOMERP_APP.MAYORISTA_RECEPCIONES</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>12142FE9-759F-4AD7-16F6-C0B710F651E1</referredTableID>
+<keyObject>3135AF76-574A-B3A1-B8B3-E4F5E43A111D</keyObject>
+<referredKeyID>3135AF76-574A-B3A1-B8B3-E4F5E43A111D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_RECEPCION</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

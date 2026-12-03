@@ -1,0 +1,217 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3BEE9F8E-A49C-51DC-2A00-BA8500A3EDF7" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="MAYORISTA_ADELANTOS">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>MAYORISTA_ADELANTOS</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_ADELANTO" id="571A4003-A775-A327-50B6-53B0064360C8">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_ADELANTOS</sourceObjSchema>
+<sourceObjName>ID_ADELANTO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="ESTADO" id="F92EC420-7F36-F4C1-977C-20642794398C">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_ADELANTOS</sourceObjSchema>
+<sourceObjName>ESTADO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<constraintName>SYS_C008816</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;ANULADO&apos;" description=""/>
+<valueDef value="&apos;DESCONTADO&apos;" description=""/>
+<valueDef value="&apos;PENDIENTE&apos;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA" id="8AFB8C4D-993A-9701-32A1-F2C48E32028F">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_ADELANTOS</sourceObjSchema>
+<sourceObjName>FECHA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_CREACION" id="EF6A55E3-7AF3-722C-2E49-226528D7BE00">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_ADELANTOS</sourceObjSchema>
+<sourceObjName>FECHA_CREACION</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_RECEPCION" id="67537223-DBCF-42DA-8AF1-621A34F26BC8">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_ADELANTOS</sourceObjSchema>
+<sourceObjName>ID_RECEPCION</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MONEDA" id="89807A1E-8F7A-C0BD-79C2-E0B740C9BF56">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_ADELANTOS</sourceObjSchema>
+<sourceObjName>MONEDA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>3 CHAR</dataTypeSize>
+<ownDataTypeParameters>3 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MONTO" id="CE536B82-1559-14E5-FD26-5C3F06D6AD28">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_ADELANTOS</sourceObjSchema>
+<sourceObjName>MONTO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>14</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,14,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MONTO_PEN" id="4D081FC9-5D94-434C-5688-9FA92805D027">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_ADELANTOS</sourceObjSchema>
+<sourceObjName>MONTO_PEN</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>14</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,14,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="OBSERVACION" id="95924EC5-13B5-3C0C-947E-8FA8192082BF">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_ADELANTOS</sourceObjSchema>
+<sourceObjName>OBSERVACION</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO_CAMBIO" id="1794AFE4-152A-5689-1C8B-EBC8C6099C81">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_ADELANTOS</sourceObjSchema>
+<sourceObjName>TIPO_CAMBIO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>4</dataTypeScale>
+<ownDataTypeParameters>,10,4</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_CENTRO_ACOPIO" id="68DEC5AF-862D-3738-4462-62625EE3BA5B">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_ADELANTOS</sourceObjSchema>
+<sourceObjName>ID_CENTRO_ACOPIO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2FE5A157-DD9C-E945-C1B5-E5BB41059147" referredColumn="21440BFC-901E-DFF7-D38E-2B080D50F892"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1633796C-582E-0161-B5AB-DBEF4CB2D7DC" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="MAYORISTA_ADELANTOS_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008817</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="571A4003-A775-A327-50B6-53B0064360C8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="329B24FC-3A64-E9E8-79D2-A3C827267054" name="FK2D3L12T6P1AQH7LCOIU2WBCW9">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="68DEC5AF-862D-3738-4462-62625EE3BA5B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

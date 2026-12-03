@@ -41,6 +41,19 @@ Thumbs.db
 sample_mayorista.json
 tmp/
 output/
+Videos/
+video_tomas/
+video_clips/
+temp_manual_inspect/
+__pycache__/
+*.pyc
+*.pyo
+
+# AI tool configs (local)
+.agents/
+.claude/
+CLAUDE.md
+.claudeignore
 
 # Entregables S04 con capturas personales (reloj + perfil) - repo publico, se entregan aparte
 docs/capturas/

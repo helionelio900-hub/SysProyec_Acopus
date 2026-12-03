@@ -7,9 +7,10 @@
 
 ## 1. DATOS DEL ESTUDIANTE
 
-* **Nombre del Estudiante:** Helio Calisaya
-* **Compañero de Equipo:** Jhymel Nelio Figueroa Chambi
-* **Equipo:** Equipo 05 - Proyecto `sitra-oro`
+* **Nombre del Estudiante:** Faijo Calisaya Helio Paul
+* **Modalidad:** Sustentación Individual
+* **Proyecto:** `sitra-oro`
+* **Docente:** Mg. Nélida Huamán Paco
 * **Sesión:** S03 - Diseño Estructural y Principios SOLID
 * **Rol o Aporte Realizado:** Evaluación Arquitectónica, Análisis SOLID e Implementación de Refactorización SOLID (`CalculadorPrecioOroService`) sobre el backend de Acopio de Oro.
 * **Link de GitHub del Proyecto:** [https://github.com/helionelio900-hub/SysProyec_Acopus](https://github.com/helionelio900-hub/SysProyec_Acopus)
@@ -117,9 +118,8 @@ El acoplamiento entre dos paquetes del mismo módulo no es automáticamente una 
 
 ## 5. ANEXO: FEEDBACK DE LA SESIÓN S03
 
-1. **Integrantes del Equipo 05:**
-   * Helio Calisaya (Presentador de este informe)
-   * Jhymel Nelio Figueroa Chambi
+1. **Estudiante / Autor:**
+   * Faijo Calisaya Helio Paul (Sustentación Individual)
 
 2. **¿Cuál es el aprendizaje más importante que te llevas de la clase de hoy?**
    * Evaluar e implementar activamente los principios SOLID sobre el código real del backend mediante refactorización basada en interfaces.

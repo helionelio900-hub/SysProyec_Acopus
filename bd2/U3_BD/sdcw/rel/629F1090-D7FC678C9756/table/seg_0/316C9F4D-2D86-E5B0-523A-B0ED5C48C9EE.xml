@@ -1,0 +1,90 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="316C9F4D-2D86-E5B0-523A-B0ED5C48C9EE" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="ZONAS_ACOPIO">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>ZONAS_ACOPIO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_ZONA" id="115BD17A-4ECB-CB4F-182F-865DA2C66E0A">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>ZONAS_ACOPIO</sourceObjSchema>
+<sourceObjName>ID_ZONA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="NOMBRE" id="F7EB29DD-6034-2D96-7A6D-4FAF3B11A8B1">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>ZONAS_ACOPIO</sourceObjSchema>
+<sourceObjName>NOMBRE</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EA023EC1-700F-5C46-D0CC-EA9BD067EEA8" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="ZONAS_ACOPIO_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008780</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="115BD17A-4ECB-CB4F-182F-865DA2C66E0A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="685E0EF0-8101-3ADA-F5E2-DCA64C388C25" name="UKDXRP9DAF7J3OD8OMY2U1DR8YU">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UKDXRP9DAF7J3OD8OMY2U1DR8YU</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:31 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F7EB29DD-6034-2D96-7A6D-4FAF3B11A8B1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C78F697E-51BC-7BF7-FF19-53A25FF260EB" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="UKDXRP9DAF7J3OD8OMY2U1DR8YU">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UKDXRP9DAF7J3OD8OMY2U1DR8YU</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F7EB29DD-6034-2D96-7A6D-4FAF3B11A8B1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

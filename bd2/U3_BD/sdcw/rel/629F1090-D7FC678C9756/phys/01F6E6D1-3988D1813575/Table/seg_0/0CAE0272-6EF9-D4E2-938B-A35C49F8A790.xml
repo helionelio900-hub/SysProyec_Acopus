@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="MINEROS" directorySegmentName="seg_0" id="0CAE0272-6EF9-D4E2-938B-A35C49F8A790">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<schemaObject>2D573E98-A508-5C16-22C7-B818E469FAC9</schemaObject>
+<logging>YES</logging>
+<partitionList class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionListOraclev11g" name="PL4" id="16D4D7C0-DF7B-E386-BC81-838B978FCBE3">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<columnIDs>ABC2D83E-3724-DCB9-468A-625EAE7081DA</columnIDs>
+<hashPQuantity>4</hashPQuantity>
+<partitionType>HASH BY QUANTITY</partitionType>
+</partitionList>
+<partitioned>YES</partitioned>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>77286D16-32ED-50CA-2A4D-E3CBD43DD203</segment>
+<tableSpace>91C2FFAA-59CC-2BB9-641A-C3222E1AC15E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="DOCUMENTO_IDENTIDAD" id="0E94FA7A-01EE-2811-168B-DA5FB32662C7">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="NOMBRES_APELLIDOS" id="1C854183-D62D-10D4-B81D-B603095FEF11">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ZONA_PROCEDENCIA" id="3886324D-AAD0-7464-65FE-610BBE7AA056">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TELEFONO" id="3B13E749-E05A-A5C2-24EB-612A7C51A811">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_CENTRO_ACOPIO" id="42D0D448-BB49-127C-E81E-812F59D73EB2">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_MINERO" id="ABC2D83E-3724-DCB9-468A-625EAE7081DA">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<autoIncrementDDL>IDENTITY_CLAUSE</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="FECHA_REGISTRO" id="BE06BA55-26A5-20B2-5ABF-F9BF77948E7C">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<defaultValue>CURRENT_TIMESTAMP</defaultValue>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="MINEROS_PK" id="4A7943F8-82D3-99EB-A0DA-96B7E0B9758B">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:31 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<schemaObject>2D573E98-A508-5C16-22C7-B818E469FAC9</schemaObject>
+<partitioned>true</partitioned>
+<segment>B05873CF-57F3-1873-C5F6-056FD63928B8</segment>
+<indexSegment>B05873CF-57F3-1873-C5F6-056FD63928B8</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="MINEROS_DOCUMENTO_IDENTIDAD_UN" id="BF26DB02-01D0-9A60-BAD2-D7858E81C249">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:31 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<schemaObject>2D573E98-A508-5C16-22C7-B818E469FAC9</schemaObject>
+<segment>2FA5CBF7-9F36-A8D6-55B3-438609C66AF2</segment>
+<tableSpace>4E7C878C-122E-8A65-A09F-D02F2D5C437A</tableSpace>
+<indexSegment>2FA5CBF7-9F36-A8D6-55B3-438609C66AF2</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

@@ -1,0 +1,121 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="RECEPCION_LEYES" directorySegmentName="seg_0" id="72907AEE-9C66-1041-61AD-3BE6DE876F1E">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<schemaObject>2D573E98-A508-5C16-22C7-B818E469FAC9</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>BEF9D7D3-200F-86A6-5F96-157238C69670</segment>
+<tableSpace>91C2FFAA-59CC-2BB9-641A-C3222E1AC15E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="ONZA_USD" id="07D5C466-AFA8-8FEC-521B-86FB7067F4F3">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_LEY" id="09CD5B24-3029-D027-5711-DF7253DAC31E">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TOTAL_PEN" id="0B8C4213-CCB5-C2FD-DF31-85463F6740A8">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PORCENTAJE" id="0E6469DC-163E-F958-06C1-497CB1CE3B06">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TIPO_CAMBIO" id="5E47609C-B298-54F0-5B8A-745A2E5F4155">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_DETALLE" id="8A652C91-2A84-3684-5AAF-BEEC18B50B36">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<autoIncrementDDL>IDENTITY_CLAUSE</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="PRECIO_USD" id="A3958956-0012-F2D6-C190-C8B4D0EE01E1">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_RECEPCION" id="B20F70C3-6539-09EB-5F7B-8061AC5E8688">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PESO_FUNDIDO_G" id="DAA60827-F1ED-DF27-F295-6A82ACF216E1">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PESO_SIN_FUNDIR_G" id="E4D4CEAD-7D7B-C467-17AD-80A3A9DDF241">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PRECIO_PEN" id="F99AF960-5D35-C11C-7398-E005CD218170">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="UQ_RECEPCION_LEY" id="3E04B8ED-D097-B9A1-8FBA-A2CF820692DD">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<schemaObject>2D573E98-A508-5C16-22C7-B818E469FAC9</schemaObject>
+<segment>2FA5CBF7-9F36-A8D6-55B3-438609C66AF2</segment>
+<tableSpace>4E7C878C-122E-8A65-A09F-D02F2D5C437A</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FKAEIYYMR4QNQ19TI0Q0L01PK52" id="4D4B5181-0460-B1A1-7BB0-F5BFAFB6FD44">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FKH8EC313U3HSONNLFHVQBVKCJN" id="8B505EFD-6D5D-6B9F-C88B-3392725BF65F">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="RECEPCION_LEYES_PK" id="93B84FDC-4E87-746A-CF82-5DF79FA3113B">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:31 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<schemaObject>2D573E98-A508-5C16-22C7-B818E469FAC9</schemaObject>
+<segment>2FA5CBF7-9F36-A8D6-55B3-438609C66AF2</segment>
+<tableSpace>4E7C878C-122E-8A65-A09F-D02F2D5C437A</tableSpace>
+<indexSegment>2FA5CBF7-9F36-A8D6-55B3-438609C66AF2</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="UQ_RECEPCION_LEY" id="50621831-D845-C7C3-637C-688189006A5D">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:31 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<segment>2FA5CBF7-9F36-A8D6-55B3-438609C66AF2</segment>
+<tableSpace>4E7C878C-122E-8A65-A09F-D02F2D5C437A</tableSpace>
+<existingIndex>3E04B8ED-D097-B9A1-8FBA-A2CF820692DD</existingIndex>
+<indexSegment>2FA5CBF7-9F36-A8D6-55B3-438609C66AF2</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

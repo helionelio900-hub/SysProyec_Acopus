@@ -130,13 +130,45 @@ export class AcopioPreviewService {
     this.cajaDemo = this.cajaDemo.map((m) => (m.idMovimiento === id ? { ...m, anulado: true, anulable: false } : m));
     return of({ ...this.cajaDemo.find((m) => m.idMovimiento === id)! });
   }
+  cotizacionesColor(): Observable<{ color: string; precioGramoPen: number; fechaPublicacion: string }[]> {
+    return of([
+      { color: 'ROJO', precioGramoPen: 362.40, fechaPublicacion: new Date().toISOString() },
+      { color: 'VERDE', precioGramoPen: 331.80, fechaPublicacion: new Date().toISOString() }
+    ]);
+  }
+  acumulados(): Observable<any> {
+    return of({
+      fechaInicio: fechaHace(7).slice(0, 10),
+      fechaFin: new Date().toISOString().slice(0, 10),
+      rojoG: 450.25,
+      verdeG: 320.10,
+      totalG: 770.35,
+      totalPagadoPen: 275800.00
+    });
+  }
+  ajustesAcopiador(): Observable<any[]> {
+    return of([]);
+  }
 }
 
 /** Mineros ficticios para la vista previa (sustituye al servicio real de mineros). */
 @Injectable()
 export class MinerosPreviewService {
-  listar(): Observable<{ idMinero: number; documentoIdentidad: string; nombresApellidos: string; fechaRegistro: string }[]> {
-    return of(MINEROS.map((m) => ({ ...m, fechaRegistro: fechaHace(60) })));
+  listar(): Observable<any[]> {
+    return of(MINEROS.map((m) => ({ ...m, telefono: '951884219', zonaProcedencia: 'La Rinconada - Sector Lunar', fechaRegistro: fechaHace(60) })));
+  }
+  obtener(id: number): Observable<any> {
+    const m = MINEROS.find(x => x.idMinero === id) || MINEROS[0];
+    return of({ ...m, telefono: '951884219', zonaProcedencia: 'La Rinconada - Sector Lunar', fechaRegistro: fechaHace(60) });
+  }
+  crear(req: any): Observable<any> {
+    return of({ idMinero: 99, ...req, fechaRegistro: new Date().toISOString() });
+  }
+  actualizar(id: number, req: any): Observable<any> {
+    return of({ idMinero: id, ...req, fechaRegistro: new Date().toISOString() });
+  }
+  eliminar(id: number): Observable<void> {
+    return of(undefined);
   }
 }
 
@@ -156,6 +188,9 @@ export class MinerosPreviewService {
         <a routerLink="/vista-previa/acopio" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Resumen</a>
         <a routerLink="/vista-previa/acopio/caja" routerLinkActive="active">Caja y adelantos</a>
         <a routerLink="/vista-previa/acopio/mercado" routerLinkActive="active">Mercado del oro</a>
+        <a routerLink="/vista-previa/acopio/operaciones" routerLinkActive="active">Compras de oro</a>
+        <a routerLink="/vista-previa/acopio/mineros" routerLinkActive="active">Mineros</a>
+        <a routerLink="/vista-previa/acopio/mineros/nuevo" routerLinkActive="active">Registrar minero</a>
       </aside>
       <main class="content" id="main-content">
         <p class="preview-banner" role="status">Vista previa de desarrollo · Datos ficticios de demostración, no operaciones reales</p>

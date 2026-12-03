@@ -1,0 +1,69 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="RECEPCION_ACUMULADA" directorySegmentName="seg_0" id="F745FBF3-9A0B-50A6-EF6A-FC8F38D69F15">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<schemaObject>2D573E98-A508-5C16-22C7-B818E469FAC9</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>BEF9D7D3-200F-86A6-5F96-157238C69670</segment>
+<tableSpace>91C2FFAA-59CC-2BB9-641A-C3222E1AC15E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="ID_ACUMULADA" id="24075DEA-B6AD-8BAF-B280-149D0732535E">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_ORIGEN" id="9914F113-9C20-5A7E-7756-C7A2C735EA7D">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_RAC_DESTINO" id="0CB17CF5-3803-52C7-AEC1-FC4465D97C56">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<schemaObject>2D573E98-A508-5C16-22C7-B818E469FAC9</schemaObject>
+<segment>2FA5CBF7-9F36-A8D6-55B3-438609C66AF2</segment>
+<tableSpace>4E7C878C-122E-8A65-A09F-D02F2D5C437A</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_RAC_ORIGEN" id="1C7D1ADC-B17F-53B0-F2C9-EA21FC101470">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_RAC_DESTINO" id="3190D538-169E-1CB4-91F4-52EF6DEFF253">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="RECEPCION_ACUMULADA_PK" id="14868264-9054-44FE-7D4D-73A5896967D9">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:31 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<schemaObject>2D573E98-A508-5C16-22C7-B818E469FAC9</schemaObject>
+<segment>2FA5CBF7-9F36-A8D6-55B3-438609C66AF2</segment>
+<tableSpace>4E7C878C-122E-8A65-A09F-D02F2D5C437A</tableSpace>
+<indexSegment>2FA5CBF7-9F36-A8D6-55B3-438609C66AF2</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.storage.oracle.TableCheckConstraintOracle">
+<TableCheckConstraint name="CK_RAC_DISTINTA" id="9A91AC6E-4A75-1D5B-EBBD-F09E4C927DD9">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</TableCheckConstraint>
+</tableCheckConstraints>
+</TableProxyOraclev20c>

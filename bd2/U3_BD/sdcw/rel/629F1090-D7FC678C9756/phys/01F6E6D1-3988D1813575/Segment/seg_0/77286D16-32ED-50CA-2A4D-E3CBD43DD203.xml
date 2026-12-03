@@ -1,0 +1,10 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<SegmentOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.SegmentOraclev10g" name="Storage69" directorySegmentName="seg_0" id="77286D16-32ED-50CA-2A4D-E3CBD43DD203">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<maxTrans>255</maxTrans>
+<scInitialExtent>8</scInitialExtent>
+<scMaxExtents>2147483645</scMaxExtents>
+<scNextExtent>128</scNextExtent>
+</SegmentOraclev10g>

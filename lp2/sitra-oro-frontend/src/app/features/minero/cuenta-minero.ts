@@ -65,6 +65,9 @@ export class CuentaMinero implements OnInit {
 
   ngOnInit(): void {
     if (this.modo === 'ingreso') {
+      if (this.route.snapshot.queryParamMap.has('form')) {
+        return;
+      }
       void this.auth.iniciarLogin();
       return;
     }

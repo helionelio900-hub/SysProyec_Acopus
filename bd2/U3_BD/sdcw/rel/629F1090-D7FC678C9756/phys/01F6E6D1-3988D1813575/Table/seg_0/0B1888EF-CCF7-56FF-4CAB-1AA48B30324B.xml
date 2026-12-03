@@ -1,0 +1,188 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="TRANSACCIONES_G2" directorySegmentName="seg_0" id="0B1888EF-CCF7-56FF-4CAB-1AA48B30324B">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<schemaObject>2D573E98-A508-5C16-22C7-B818E469FAC9</schemaObject>
+<logging>YES</logging>
+<partitionList class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionListOraclev11g" name="PL5" id="A032A0A8-E9B5-4C48-FC02-BA88B6F0B60E">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<columnIDs>537692C9-B80F-7470-CB44-4B71F1A7DC39</columnIDs>
+</partitionList>
+<partitioned>YES</partitioned>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>77286D16-32ED-50CA-2A4D-E3CBD43DD203</segment>
+<tableSpace>91C2FFAA-59CC-2BB9-641A-C3222E1AC15E</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="ID_LIQUIDACION_G1" id="00B96E3C-12B4-2032-3F59-B3D2D21499EE">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_CENTRO_ACOPIO" id="20B80069-C86D-5F19-CB62-38C149A13162">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_MINERO" id="25A1B67E-EFFC-1850-748D-45FD53A387EA">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ANULADA" id="2F7AE71D-765A-07B8-0F79-91D372A2A1E5">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TOTAL_PAGADO_PEN" id="43B2F42A-EBE1-1741-B0AB-1AC6136A9AE2">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="FECHA_TRANSACCION" id="537692C9-B80F-7470-CB44-4B71F1A7DC39">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<defaultValue>CURRENT_TIMESTAMP</defaultValue>
+</ColumnProxy>
+<ColumnProxy name="PRECIO_APLICADO_PEN" id="5741B86A-68C7-801B-E763-D6356B78EDB7">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_TRANSACCION_G2" id="5ACE20F7-D887-53B5-0178-ED6CB57FE6CE">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<autoIncrementDDL>IDENTITY_CLAUSE</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="PESO_FUNDIDO_NETO_G" id="8101934B-C44D-2CC6-7D2E-77D83A1DC63B">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TIPO_ORO" id="8AEB4372-D9B5-DEC8-37A0-FAA4A8BA9664">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_COMPRA_G2" id="B9C9507F-701C-6903-9FCE-D741DD8F1AA5">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PESO_SIN_FUNDIR_G" id="C74230F0-7072-5645-2113-C8FEA03BC51D">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_RECEPCION_MAYORISTA" id="E5E3F65A-E1BA-62B8-C315-40DE61204344">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK9O4AR26HWGK8KEW2Y9EQ85X50" id="A32501AD-C37B-5642-5253-40680119BC0E">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_G2_LIQUIDACION_G1" id="C69EB499-2DA4-50D0-C48F-9C96BAD18A26">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_G2_MINERO" id="EEC5E0DD-ECEC-35CB-DBF8-44406AEBA88F">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<partitions>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="P_TRANS_2026_Q1" id="98A38488-DB47-40EE-2D20-00029F92E6EF">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>2</position>
+<segment>BEF9D7D3-200F-86A6-5F96-157238C69670</segment>
+<tableSpace>91C2FFAA-59CC-2BB9-641A-C3222E1AC15E</tableSpace>
+<valueList>TIMESTAMP&apos; 2026-04-01 00:00:00&apos;</valueList>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="P_TRANS_2026_Q2" id="AB293675-B75A-49F5-56D5-24E5AB9E6D9A">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>3</position>
+<segment>BEF9D7D3-200F-86A6-5F96-157238C69670</segment>
+<tableSpace>91C2FFAA-59CC-2BB9-641A-C3222E1AC15E</tableSpace>
+<valueList>TIMESTAMP&apos; 2026-07-01 00:00:00&apos;</valueList>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="P_TRANS_2026_Q3" id="B4B1B310-A6C7-EE29-5319-E716C2B85CAE">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>4</position>
+<segment>BEF9D7D3-200F-86A6-5F96-157238C69670</segment>
+<tableSpace>91C2FFAA-59CC-2BB9-641A-C3222E1AC15E</tableSpace>
+<valueList>TIMESTAMP&apos; 2026-10-01 00:00:00&apos;</valueList>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="P_TRANS_2026_Q4" id="695C4CF5-D587-1219-0516-89246F8847FF">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>5</position>
+<segment>BEF9D7D3-200F-86A6-5F96-157238C69670</segment>
+<tableSpace>91C2FFAA-59CC-2BB9-641A-C3222E1AC15E</tableSpace>
+<valueList>TIMESTAMP&apos; 2027-01-01 00:00:00&apos;</valueList>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="P_TRANS_FUTURO" id="8DF09AE4-DB45-F5AA-2DAE-5B48A4399AFB">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>6</position>
+<segment>BEF9D7D3-200F-86A6-5F96-157238C69670</segment>
+<tableSpace>91C2FFAA-59CC-2BB9-641A-C3222E1AC15E</tableSpace>
+<valueList>MAXVALUE</valueList>
+</Partition>
+<Partition class="oracle.dbtools.crest.model.design.storage.oracle.v11g.PartitionOraclev11g" name="P_TRANS_HISTORICO" id="955F71FC-C9C3-01C8-B0C2-63A05E72D6B3">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<dataSegmentCompression>NO</dataSegmentCompression>
+<logging>YES</logging>
+<position>1</position>
+<segment>BEF9D7D3-200F-86A6-5F96-157238C69670</segment>
+<tableSpace>91C2FFAA-59CC-2BB9-641A-C3222E1AC15E</tableSpace>
+<valueList>TIMESTAMP&apos; 2026-01-01 00:00:00&apos;</valueList>
+</Partition>
+</partitions>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="TRANSACCIONES_G2_PK" id="F540CA99-4B03-2756-5445-A18215ED789F">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:31 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<schemaObject>2D573E98-A508-5C16-22C7-B818E469FAC9</schemaObject>
+<segment>2FA5CBF7-9F36-A8D6-55B3-438609C66AF2</segment>
+<tableSpace>4E7C878C-122E-8A65-A09F-D02F2D5C437A</tableSpace>
+<indexSegment>2FA5CBF7-9F36-A8D6-55B3-438609C66AF2</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

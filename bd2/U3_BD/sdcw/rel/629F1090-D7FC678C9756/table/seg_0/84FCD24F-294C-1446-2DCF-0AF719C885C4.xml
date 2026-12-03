@@ -1,0 +1,86 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="84FCD24F-294C-1446-2DCF-0AF719C885C4" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="LEYES_ORO">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>LEYES_ORO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_LEY" id="792AE2BE-E1F0-8005-EF2C-A3C5E5AE5329">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>LEYES_ORO</sourceObjSchema>
+<sourceObjName>ID_LEY</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="VALOR" id="1ACD1DD7-4951-B59E-D0A7-289AC9AFF985">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>LEYES_ORO</sourceObjSchema>
+<sourceObjName>VALOR</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>4</dataTypeScale>
+<ownDataTypeParameters>,7,4</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="541609AE-9C16-199C-5533-E9D81F94F3F7" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="LEYES_ORO_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008742</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="792AE2BE-E1F0-8005-EF2C-A3C5E5AE5329"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A7EFAD64-78C1-92DF-1839-22ECDECE52CC" name="UQ_LEY_VALOR">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UQ_LEY_VALOR</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:31 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1ACD1DD7-4951-B59E-D0A7-289AC9AFF985"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="343D2DC5-1ABE-8BE4-A938-147F68C62405" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="UQ_LEY_VALOR">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UQ_LEY_VALOR</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1ACD1DD7-4951-B59E-D0A7-289AC9AFF985"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

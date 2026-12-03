@@ -1,16 +1,18 @@
-$item = Get-Item "docs\S13_LP2_Equipo05_FaijoCalisayaHelioPaul.docx"
-$docxPath = $item.FullName
-$pdfPath = [System.IO.Path]::ChangeExtension($docxPath, ".pdf")
+﻿param(
+    [string]$docxPath,
+    [string]$pdfPath
+)
 
 $word = New-Object -ComObject Word.Application
 $word.Visible = $false
 try {
     $doc = $word.Documents.Open($docxPath)
-    $doc.ExportAsFixedFormat($pdfPath, 17) # 17 = wdExportFormatPDF
-    $doc.Close(0)
-    Write-Host "PDF generado exitosamente en: $pdfPath"
+    # 17 = wdExportFormatPDF
+    $doc.SaveAs([ref]$pdfPath, [ref]17)
+    $doc.Close()
+    Write-Host "SUCCESS: PDF generated at $pdfPath"
 } catch {
-    Write-Error $_
+    Write-Host "ERROR: $_"
 } finally {
     $word.Quit()
 }

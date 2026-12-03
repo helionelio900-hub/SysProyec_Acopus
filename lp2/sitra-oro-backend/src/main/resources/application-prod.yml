@@ -47,7 +47,7 @@ bomerp:
 
 sitra:
   identidad:
-    codart-token: ${SITRA_IDENTIDAD_CODART_TOKEN:Ia6TNace6uayn8OrukeiWuzTiGcy4GKxNCQe5fOKbNOzozJmR8ApQwRkbNmy}
+    codart-token: ${SITRA_IDENTIDAD_CODART_TOKEN:}
 
 management:
   endpoints:

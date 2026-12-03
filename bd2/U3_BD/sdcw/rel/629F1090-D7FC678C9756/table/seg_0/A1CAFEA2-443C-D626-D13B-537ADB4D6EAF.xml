@@ -1,0 +1,147 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A1CAFEA2-443C-D626-D13B-537ADB4D6EAF" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="LOTE_EXPORTACION_PARTIDAS">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>LOTE_EXPORTACION_PARTIDAS</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_PARTIDA" id="60C51928-48D4-9C2F-C0AA-DBA006AA5BF3">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>LOTE_EXPORTACION_PARTIDAS</sourceObjSchema>
+<sourceObjName>ID_PARTIDA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="LECTURA_DECIMAL" id="541EEE48-3C1D-27B6-8954-B204C7DB4954">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>LOTE_EXPORTACION_PARTIDAS</sourceObjSchema>
+<sourceObjName>LECTURA_DECIMAL</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,12,6</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_LIQUIDACION_G1" id="0518DC61-B98B-CD37-6D0D-179DAD5FCB4D">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>LOTE_EXPORTACION_PARTIDAS</sourceObjSchema>
+<sourceObjName>ID_LIQUIDACION_G1</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="683138EF-3068-1112-0AE6-27DC5BBE75F4" referredColumn="8B7C3C47-D276-C811-B949-CE3CDFB8CF53"/>
+</associations>
+</Column>
+<Column name="ID_LOTE" id="2D01BFD7-252A-7F11-7393-93483A908514">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>LOTE_EXPORTACION_PARTIDAS</sourceObjSchema>
+<sourceObjName>ID_LOTE</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="011FEE12-E449-FF9C-D63C-3C7FBE5E6360" referredColumn="8DA1B2A4-509F-8A34-ECF2-20DC619BAF4B"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="61AD23FA-6D33-8DB6-4D4D-829B558D5009" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="LOTE_EXPORTACION_PARTIDAS_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008750</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="60C51928-48D4-9C2F-C0AA-DBA006AA5BF3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C736DDF7-E0BB-C41E-1117-877045E3CEA2" name="UQ_LOTE_PART_LIQ">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UQ_LOTE_PART_LIQ</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:31 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0518DC61-B98B-CD37-6D0D-179DAD5FCB4D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A303F583-55BC-A6FA-6D30-39027384B92F" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="UQ_LOTE_PART_LIQ">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UQ_LOTE_PART_LIQ</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0518DC61-B98B-CD37-6D0D-179DAD5FCB4D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E5771A95-F3ED-8990-5669-29B5DB6DCA3B" name="FKAFHOYQYPL92JI4B3AC23M7U58">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0518DC61-B98B-CD37-6D0D-179DAD5FCB4D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="70E6F81B-BC06-710C-33E8-78B3F6A2AD37" name="FKJECUNMP3S58U5671KTG8E7S6I">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2D01BFD7-252A-7F11-7393-93483A908514"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

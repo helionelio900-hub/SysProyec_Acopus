@@ -8,10 +8,10 @@
 
 ## SISTEMA DE TRAZABILIDAD Y LIQUIDACIÓN EN ACOPIO DE ORO (SITRA-ORO)
 
-* **Asignatura:** Lenguaje de Programación II / Análisis y Diseño de Sistemas
-* **Docente Titular:** Ing. Erick David Salazar
+* **Asignatura:** Análisis y Diseño de Sistemas (ADS) / Lenguaje de Programación II
+* **Docente Titular:** Mg. Nélida Huamán Paco / Ing. Erick David Salazar
 * **Estudiante:** Faijo Calisaya Helio Paul
-* **Equipo de Trabajo:** Equipo 05
+* **Modalidad:** Sustentación Individual
 * **Ciclo y Semestre Académico:** Ciclo IV — 2026-II
 * **Línea de Investigación / Dominio:** Ingeniería de Software y Sistemas de Información Empresarial
 * **Repositorio de Código Fuente:** https://github.com/helionelio900-hub/SysProyec_Acopus
@@ -502,7 +502,7 @@ La inspección de los artefactos existentes en el repositorio (`lp2/sitra-oro-ba
 \
 __________________________________  
 **Faijo Calisaya Helio Paul**  
-Estudiante Investigador — Equipo 05  
+Estudiante / Autor — Sustentación Individual  
 Escuela Profesional de Ingeniería de Sistemas  
 Facultad de Ingeniería y Arquitectura  
 **Universidad Peruana Unión (UPeU)**  
@@ -510,7 +510,7 @@ Facultad de Ingeniería y Arquitectura
 \
 \
 __________________________________  
-**Ing. Erick David Salazar**  
-Docente de Asignatura  
+**Mg. Nélida Huamán Paco**  
+Docente de Análisis y Diseño de Sistemas  
 Escuela Profesional de Ingeniería de Sistemas  
 **Universidad Peruana Unión (UPeU)**  

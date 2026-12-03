@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="2AF7A4F3-1357-E754-87DE-C358622742C8" containerWithKeyObject="B502791A-2FCB-14AE-36E2-D9BC5978FE35" localFKIndex="F5DC7AED-2CCB-32D5-2691-467F512F0342" name="FK_AJUSTE_G2_COMPRA">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>FK_AJUSTE_G2_COMPRA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:44:24 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<importedID>D74DCFC8-DE61-3CD3-A5E8-545AAD8D0D02</importedID>
+<referredTableLongName>BOMERP_APP.TRANSACCIONES_G2</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>0B1888EF-CCF7-56FF-4CAB-1AA48B30324B</referredTableID>
+<keyObject>F540CA99-4B03-2756-5445-A18215ED789F</keyObject>
+<referredKeyID>F540CA99-4B03-2756-5445-A18215ED789F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_TRANSACCION_G2</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

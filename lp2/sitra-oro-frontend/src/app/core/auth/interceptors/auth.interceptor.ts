@@ -23,6 +23,11 @@ export const YA_REINTENTADO = new HttpContextToken<boolean>(() => false);
 export const authInterceptor: HttpInterceptorFn = (request, next) => {
   const auth = inject(AuthService);
 
+  // Evitar interceptar o redirigir si ya estamos en la pantalla de callback OAuth2
+  if (typeof window !== 'undefined' && (window.location.pathname.startsWith('/auth/callback') || window.location.pathname.startsWith('/vista-previa'))) {
+    return next(request);
+  }
+
   // Evitar inyectar token a Keycloak o endpoints de autenticación propios
   if (
     request.url.includes('/protocol/openid-connect') ||
@@ -52,8 +57,15 @@ export const authInterceptor: HttpInterceptorFn = (request, next) => {
       if (error instanceof HttpErrorResponse && error.status === 401) {
         // Prevenir bucles infinitos: reintentar UNA sola vez por petición
         const yaReintentado = request.context.get(YA_REINTENTADO);
-        if (yaReintentado) {
-          void auth.iniciarLogin(window.location.pathname);
+        if (yaReintentado || auth.enCooldownPostLogin()) {
+          return throwError(() => error);
+        }
+
+        // Si no hay refresh_token disponible, redirigir a login una sola vez
+        if (!auth.refreshToken()) {
+          if (!auth.enCooldownPostLogin() && !window.location.pathname.startsWith('/vista-previa')) {
+            void auth.iniciarLogin(window.location.pathname);
+          }
           return throwError(() => error);
         }
 
@@ -69,11 +81,15 @@ export const authInterceptor: HttpInterceptorFn = (request, next) => {
               return next(retryReq);
             }
             // Si el refresco falló, manda a login preservando destino
-            void auth.iniciarLogin(window.location.pathname);
+            if (!auth.enCooldownPostLogin()) {
+              void auth.iniciarLogin(window.location.pathname);
+            }
             return throwError(() => error);
           }),
           catchError((refreshErr) => {
-            void auth.iniciarLogin(window.location.pathname);
+            if (!auth.enCooldownPostLogin()) {
+              void auth.iniciarLogin(window.location.pathname);
+            }
             return throwError(() => refreshErr);
           }),
         );

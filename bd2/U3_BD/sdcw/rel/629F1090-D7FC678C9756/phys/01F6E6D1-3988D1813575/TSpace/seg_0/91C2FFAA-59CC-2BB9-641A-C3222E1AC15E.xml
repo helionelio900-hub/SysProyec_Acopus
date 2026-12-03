@@ -1,0 +1,42 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableSpaceOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TableSpaceOraclev10g" name="TS_SITRA" directorySegmentName="seg_0" id="91C2FFAA-59CC-2BB9-641A-C3222E1AC15E">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>TS_SITRA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<dsInitialExtent>65536</dsInitialExtent>
+<dsMaxExtents>2147483645</dsMaxExtents>
+<emUniformSize>0</emUniformSize>
+<extentManagement>LOCAL</extentManagement>
+<minExtLen>65536</minExtLen>
+<dsCompression>NOCOMPRESS</dsCompression>
+<encrypt>NO</encrypt>
+<fileType>SMALLFILE</fileType>
+<inMemory>NO</inMemory>
+<dataFiles>
+<DataFile class="oracle.dbtools.crest.model.design.storage.oracle.v10g.DataFileOraclev10g" name="sitra01.dbf" id="599FD06E-B54F-53DE-F674-6F2163387E0E">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjName>/opt/oracle/oradata/FREE/FREEPDB1/sitra01.dbf</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:44:24 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<autoextend>ON</autoextend>
+<fileName>/opt/oracle/oradata/FREE/FREEPDB1/sitra01.dbf</fileName>
+<nextBlockSize>10240</nextBlockSize>
+<size>102400</size>
+</DataFile>
+<DataFile class="oracle.dbtools.crest.model.design.storage.oracle.v10g.DataFileOraclev10g" name="sitra02.dbf" id="B0293CB6-DD72-0443-BB15-F72607C32A54">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjName>/opt/oracle/oradata/FREE/FREEPDB1/sitra02.dbf</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:44:24 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<autoextend>ON</autoextend>
+<fileName>/opt/oracle/oradata/FREE/FREEPDB1/sitra02.dbf</fileName>
+<nextBlockSize>10240</nextBlockSize>
+<size>102400</size>
+</DataFile>
+</dataFiles>
+</TableSpaceOraclev10g>

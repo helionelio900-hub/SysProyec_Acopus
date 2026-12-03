@@ -1,0 +1,80 @@
+[00:00 - 00:02] es para el martes que viene
+[00:02 - 00:04] martes en la mañana?
+[00:04 - 00:06] ya no hay problema
+[00:06 - 00:08] pero está haciendo lo que va a hacer este
+[00:08 - 00:10] es para el martes que viene
+[00:10 - 00:12] ah, para este martes viene?
+[00:12 - 00:14] si es para el martes que viene
+[00:14 - 00:16] bueno, eso nos comunicará
+[00:16 - 00:18] bueno, pero ya, ya, ya
+[00:18 - 00:20] no es tan malo
+[00:20 - 00:23] Bueno, eso nos comunicó el docento.
+[00:23 - 00:25] Bueno, pero ya, ya, ya, ya, no es malo.
+[00:25 - 00:28] No, no.
+[00:28 - 00:31] No, no es para el siguiente martes.
+[00:31 - 00:33] No, es para el siguiente martes.
+[00:33 - 00:37] Este martes el docento nos va a realizar para el siguiente martes.
+[00:37 - 00:41] Yo he entendido que es para tercera sampa, el 16.
+[00:41 - 00:43] No, no, sí, es para el 16.
+[00:43 - 00:45] Pero sí, es para la tercera sampa, el 16.
+[00:45 - 00:48] No, es para el siguiente martes para el siguiente martes.
+[00:48 - 00:55] Pero el proyecto ya ya se ha terminado, a ver, el P2 va a ser atendido.
+[00:55 - 00:57] No, el P2, mira, monitorea.
+[00:57 - 00:58] A ver, ¿qué hace una consulta?
+[00:58 - 01:00] No más una poca de cuáles consultas.
+[01:00 - 01:06] Donde se ve, digamos, qué procedimiento o qué consulta se ha quedado colgado.
+[01:06 - 01:07] Más para monitorear.
+[01:07 - 01:08] ¿Cómo ha estado?
+[01:08 - 01:10] ¿Cuánto va a ser hasta ahorita?
+[01:10 - 01:15] Porque a veces, cuando hay tantas operaciones, también la computadora se dice,
+[01:15 - 01:20] lo que haya bueno y uno de esas funciones o procedimientos que hay de
+[01:20 - 01:25] ejecución y el consumo de memoria, se pone el el tolador, ¿por qué?, porque hay una
+[01:25 - 01:31] función ejecutando series y nadie lo utiliza, no está consumiendo nada, tiene que eliminar esta función
+[01:31 - 01:36] no la función, la ejecución de esa función, ya saben moditores, consultan
+[01:36 - 01:42] como se dice ahí de la base y normalmente no lo vemos en esta parte
+[01:42 - 01:53] con esas consultas no vemos, digamos, el este, no es la, como les puedo decir, la tragedia, digamos,
+[01:53 - 02:02] porque ahorita estamos en un entorno de pruebas y no generamos consultas acá a rato, ¿no?
+[02:02 - 02:07] No se pueden, entonces, pero si les voy a dar las consultas allí, pero ya, ya, pues,
+[02:07 - 02:23] Ya se acabó el semestre, ya lo ven este que voy a presentar el día martes no sé
+[02:23 - 02:35] lo que yo voy a pedirles básicamente es cómo estás gestionando tu base, cómo estás optimizando
+[02:35 - 02:42] La última parte que hemos hecho es la segunda que ya te hemos tratado sobre este tema.
+[02:42 - 02:49] Ustedes tendrán, en su proyecto tendrán que crear un nuevo usuario pues ¿no?
+[02:49 - 02:53] Un nuevo usuario llamado, ¿cómo se llama tu proyecto?
+[02:53 - 02:57] Citra, ya es va a crear un usuario, Citra digamos ¿no?
+[02:57 - 03:05] un table space citra, un datafile o dos datafiles citra ¿no? ¿ya? ¿cómo, cómo
+[03:05 - 03:11] quedará crear eso? Pero es, en ese table space, en ese table space, ahí tiene que
+[03:11 - 03:16] estar creando tus tablas ¿no? No lo vas a hacer de manera directa cuando instalamos
+[03:16 - 03:20] ahora con mi derecho crear tablas y se va con el table space por defecto que es el
+[03:20 - 03:26] users pero eso es varios pero ya hemos visto que entonces podemos crear nuestro
+[03:26 - 03:32] propio table space, nuestros propios data files, nuestros propias particiones en las
+[03:32 - 03:36] tablas, nunca de las tablas, entonces todo eso tiene que conozco, eso no hace lo
+[03:36 - 03:42] preguntar bueno, un la pregunta y el otro implementar sus
+[03:42 - 03:50] este, algún procedimiento, alguna función, procedimiento en su sistema. Claro, en los
+[03:50 - 03:56] primeros días tenemos muchos procedimientos. Yo les preguntaré, pues no, tres cosas para
+[03:56 - 04:01] preguntar, ¿no? Pero muéstanme tu modelo de datos. Tú, ese jueves, pobre alcio, no
+[04:01 - 04:09] sé, porque tablas tienes. Otro te diré, muéstanme qué procedimientos o funciones
+[04:09 - 04:18] implementé en tu baseato. Y el otro, ¿cómo está optimizado tu baseato? ¿Qué has hecho para
+[04:18 - 04:33] optimizar? Ahí me dirás, me escutarás. La primera pregunta era el diagrama relacionado. La segunda
+[04:33 - 04:39] pregunta, ¿cuáles son los procedimientos o funciones que hace implementar en tu proyecto?
+[04:41 - 04:47] Y el tercero será, ¿cómo estás optimizando tu base de datos?
+[04:48 - 04:53] Hay medidas, ¿no? Y crea dos tablets page, cuatro data files, no sé ya tu medidas.
+[04:59 - 05:01] Mejor escribir.
+[05:01 - 05:16] Primero aspecto, el modelo relacional, segundo pregunta o aspecto, qué procedimientos armacenados
+[05:16 - 05:26] o funciones has implementado en tu proyecto? Tienes que tener, tercera pregunta, cómo estás
+[05:26 - 05:32] optimizando, gestionando tus, tú vas a datos, ahí me hablarás, que era tal el
+[05:32 - 05:36] space, ahora es un diagramita, no sé, te pido.
+[05:40 - 05:42] Un informe, vamos a presentar.
+[05:44 - 05:46] Para vas a datos, claro.
+[05:49 - 05:52] Claro, tu exposición, sí.
+[05:52 - 06:08] Nuevamente, modelo relacional, la primera pregunta, el primer aspecto, el segundo aspecto, qué procedimientos o qué funciones has implementado en tu sistema, en tu baseato.
+[06:08 - 06:15] Tercera pregunta es cómo estás optimizando o gestionando tu baseato.
+[06:15 - 06:20] ahí hablarás de los tablets page, data files, particiones, todo eso y la cuarta pregunta
+[06:20 - 06:30] la cuarta les puedo decirme, ¿no?, ¿para qué sirve el comando de exportar, no sé?
+[06:30 - 06:36] No, o sea, para qué sirve un alumno en comando en el lugar de negocio?
+[06:36 - 06:42] Contididad de negocio, no, mis letras eran bien, ¿no?, ¿cómo estás este, cada
+[06:42 - 06:47] ¿De a cuánto tiempo vas a sacar vacabas de tu baseatas?
+[06:51 - 06:55] Con el tema de hoy, ¿de exportar o importar?
+[06:56 - 06:58] ¿Cómo exporta de muerto?
+[06:59 - 07:01] ¿De acuerdo a otra muestra?
+[07:02 - 07:06] ¿Tú pareces este mensaje?
+[07:08 - 07:09] ¿Qué es?

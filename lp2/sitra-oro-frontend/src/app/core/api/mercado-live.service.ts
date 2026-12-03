@@ -245,19 +245,6 @@ export class MercadoLiveService {
       })
       .catch(() => {});
 
-    // 2. SUNAT oficial (Perú)
-    this.http.get<any>('https://api.apis.net.pe/v1/tipo-cambio-sunat').subscribe({
-      next: (data) => {
-        if (data?.compra && data?.venta) {
-          this.dolarMercado.update((prev) => ({
-            interbancario: prev?.interbancario ?? Number(data.venta),
-            sunatCompra: Number(data.compra),
-            sunatVenta: Number(data.venta),
-          }));
-        }
-      },
-      error: () => {},
-    });
 
     // 3. Respaldo adicional open.er-api.com si aún no hay tipo de cambio
     this.http.get<any>('https://open.er-api.com/v6/latest/USD').subscribe({

@@ -1,0 +1,165 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="DBB4EABC-429E-2CA4-38A5-0A08472F8DC4" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="DETALLE_LIQUIDACIONES_G1">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>DETALLE_LIQUIDACIONES_G1</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_DETALLE_LIQUIDACION" id="DC3F13C3-5BE8-C192-3D57-809B0969F279">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>DETALLE_LIQUIDACIONES_G1</sourceObjSchema>
+<sourceObjName>ID_DETALLE_LIQUIDACION</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="PESO_FUNDIDO_G" id="FFEE82B4-9C5F-50D5-72F2-15463ABCBE69">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>DETALLE_LIQUIDACIONES_G1</sourceObjSchema>
+<sourceObjName>PESO_FUNDIDO_G</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>3</dataTypeScale>
+<ownDataTypeParameters>,10,3</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PRECIO_GRAMO_PEN" id="76ABAD2C-5B8B-78CA-8243-472706972D60">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>DETALLE_LIQUIDACIONES_G1</sourceObjSchema>
+<sourceObjName>PRECIO_GRAMO_PEN</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SUBTOTAL_PEN" id="6784A7E2-3960-E77F-EED9-FF5730EB73E8">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>DETALLE_LIQUIDACIONES_G1</sourceObjSchema>
+<sourceObjName>SUBTOTAL_PEN</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,12,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO_ORO" id="59ADAC17-28DF-86C2-AE0F-BC9A06549BF6">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>DETALLE_LIQUIDACIONES_G1</sourceObjSchema>
+<sourceObjName>TIPO_ORO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_LIQUIDACION_G1" id="45595923-5FD4-77AC-F6E3-9BD6E842C2EC">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>DETALLE_LIQUIDACIONES_G1</sourceObjSchema>
+<sourceObjName>ID_LIQUIDACION_G1</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="668D2ECA-412D-06F0-D866-182FDAF2C10C" referredColumn="8B7C3C47-D276-C811-B949-CE3CDFB8CF53"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B7E13C4E-F017-769A-3966-EEABB20F26D9" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="DETALLE_LIQUIDACIONES_G1_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008739</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DC3F13C3-5BE8-C192-3D57-809B0969F279"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4C323C55-1D56-8976-BDF3-3993B1BECCFA" name="UQ_DET_LIQ_G1_COLOR">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UQ_DET_LIQ_G1_COLOR</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:31 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="45595923-5FD4-77AC-F6E3-9BD6E842C2EC"/>
+<colUsage columnID="59ADAC17-28DF-86C2-AE0F-BC9A06549BF6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E8CCB7A1-6AF5-4F1F-F249-AB4C15A8B672" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="UQ_DET_LIQ_G1_COLOR">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UQ_DET_LIQ_G1_COLOR</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="45595923-5FD4-77AC-F6E3-9BD6E842C2EC"/>
+<colUsage columnID="59ADAC17-28DF-86C2-AE0F-BC9A06549BF6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="ECB98ED6-5DF4-297D-300A-D5B87641AE46" name="FK3VJIIGNDQ75Y7TH6WOI4660N1">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="45595923-5FD4-77AC-F6E3-9BD6E842C2EC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

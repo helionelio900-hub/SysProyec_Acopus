@@ -1,0 +1,254 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="72907AEE-9C66-1041-61AD-3BE6DE876F1E" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="RECEPCION_LEYES">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>RECEPCION_LEYES</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_DETALLE" id="8A652C91-2A84-3684-5AAF-BEEC18B50B36">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>RECEPCION_LEYES</sourceObjSchema>
+<sourceObjName>ID_DETALLE</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="ONZA_USD" id="07D5C466-AFA8-8FEC-521B-86FB7067F4F3">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>RECEPCION_LEYES</sourceObjSchema>
+<sourceObjName>ONZA_USD</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>14</dataTypePrecision>
+<dataTypeScale>4</dataTypeScale>
+<ownDataTypeParameters>,14,4</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PESO_FUNDIDO_G" id="DAA60827-F1ED-DF27-F295-6A82ACF216E1">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>RECEPCION_LEYES</sourceObjSchema>
+<sourceObjName>PESO_FUNDIDO_G</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>3</dataTypeScale>
+<ownDataTypeParameters>,10,3</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PESO_SIN_FUNDIR_G" id="E4D4CEAD-7D7B-C467-17AD-80A3A9DDF241">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>RECEPCION_LEYES</sourceObjSchema>
+<sourceObjName>PESO_SIN_FUNDIR_G</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>3</dataTypeScale>
+<ownDataTypeParameters>,10,3</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PORCENTAJE" id="0E6469DC-163E-F958-06C1-497CB1CE3B06">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>RECEPCION_LEYES</sourceObjSchema>
+<sourceObjName>PORCENTAJE</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>4</dataTypeScale>
+<ownDataTypeParameters>,7,4</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PRECIO_PEN" id="F99AF960-5D35-C11C-7398-E005CD218170">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>RECEPCION_LEYES</sourceObjSchema>
+<sourceObjName>PRECIO_PEN</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>18</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,18,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PRECIO_USD" id="A3958956-0012-F2D6-C190-C8B4D0EE01E1">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>RECEPCION_LEYES</sourceObjSchema>
+<sourceObjName>PRECIO_USD</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>18</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,18,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO_CAMBIO" id="5E47609C-B298-54F0-5B8A-745A2E5F4155">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>RECEPCION_LEYES</sourceObjSchema>
+<sourceObjName>TIPO_CAMBIO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>4</dataTypeScale>
+<ownDataTypeParameters>,10,4</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TOTAL_PEN" id="0B8C4213-CCB5-C2FD-DF31-85463F6740A8">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>RECEPCION_LEYES</sourceObjSchema>
+<sourceObjName>TOTAL_PEN</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>24</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,24,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_LEY" id="09CD5B24-3029-D027-5711-DF7253DAC31E">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>RECEPCION_LEYES</sourceObjSchema>
+<sourceObjName>ID_LEY</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="042D019E-7CAD-782A-B6D3-147BD3C1B908" referredColumn="792AE2BE-E1F0-8005-EF2C-A3C5E5AE5329"/>
+</associations>
+</Column>
+<Column name="ID_RECEPCION" id="B20F70C3-6539-09EB-5F7B-8061AC5E8688">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>RECEPCION_LEYES</sourceObjSchema>
+<sourceObjName>ID_RECEPCION</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="65530963-A430-A6C9-F4E0-CDB8A9CAB845" referredColumn="490ED878-68AF-376A-350C-E375C0130AF1"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="93B84FDC-4E87-746A-CF82-5DF79FA3113B" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="RECEPCION_LEYES_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008775</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8A652C91-2A84-3684-5AAF-BEEC18B50B36"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="50621831-D845-C7C3-637C-688189006A5D" name="UQ_RECEPCION_LEY">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UQ_RECEPCION_LEY</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:31 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B20F70C3-6539-09EB-5F7B-8061AC5E8688"/>
+<colUsage columnID="09CD5B24-3029-D027-5711-DF7253DAC31E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3E04B8ED-D097-B9A1-8FBA-A2CF820692DD" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="UQ_RECEPCION_LEY">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UQ_RECEPCION_LEY</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B20F70C3-6539-09EB-5F7B-8061AC5E8688"/>
+<colUsage columnID="09CD5B24-3029-D027-5711-DF7253DAC31E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4D4B5181-0460-B1A1-7BB0-F5BFAFB6FD44" name="FKAEIYYMR4QNQ19TI0Q0L01PK52">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="09CD5B24-3029-D027-5711-DF7253DAC31E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8B505EFD-6D5D-6B9F-C88B-3392725BF65F" name="FKH8EC313U3HSONNLFHVQBVKCJN">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B20F70C3-6539-09EB-5F7B-8061AC5E8688"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

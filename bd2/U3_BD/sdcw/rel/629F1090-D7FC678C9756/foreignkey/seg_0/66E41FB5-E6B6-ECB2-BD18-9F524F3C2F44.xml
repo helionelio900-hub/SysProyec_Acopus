@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="66E41FB5-E6B6-ECB2-BD18-9F524F3C2F44" containerWithKeyObject="C2D1E50B-DD0A-E7E3-4602-58CF8A78817A" localFKIndex="1A36AA8D-3D49-2F20-852F-751DFADCDB12" name="SYS_C008839">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008839</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<referredTableLongName>BOMERP_APP.SOL_ENTREGA_MINERO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>9A7D974D-AA6D-7940-AB8A-A7D2B0D7BAC9</referredTableID>
+<keyObject>C7669D28-1A29-3A72-1FAD-7D9ABB10FC4D</keyObject>
+<referredKeyID>C7669D28-1A29-3A72-1FAD-7D9ABB10FC4D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_SOLICITUD</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

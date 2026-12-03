@@ -1,0 +1,201 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5E1A7F4E-416C-2A2E-CCDD-D3691CF69768" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="CENTROS_ACOPIO">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>CENTROS_ACOPIO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_CENTRO_ACOPIO" id="21440BFC-901E-DFF7-D38E-2B080D50F892">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>CENTROS_ACOPIO</sourceObjSchema>
+<sourceObjName>ID_CENTRO_ACOPIO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="ACTIVO" id="AAB22B3F-941B-AF43-7B74-4651596F7AC6">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>CENTROS_ACOPIO</sourceObjSchema>
+<sourceObjName>ACTIVO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DIRECCION" id="163F4184-D8FA-F7BB-E278-128BB5B0FEF8">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>CENTROS_ACOPIO</sourceObjSchema>
+<sourceObjName>DIRECCION</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_CUENTA_ACOPIADOR" id="CA90633C-7320-B20F-C6AF-F73CB7A517F1">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>CENTROS_ACOPIO</sourceObjSchema>
+<sourceObjName>ID_CUENTA_ACOPIADOR</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1E7679DF-371C-6473-DE45-E3C5F92AF4F3" referredColumn="3D728304-15E1-8378-7AA6-D38C149398EE"/>
+</associations>
+</Column>
+<Column name="NOMBRE" id="108D5AE1-F5CF-64DC-FD9A-FC8E688F4D53">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>CENTROS_ACOPIO</sourceObjSchema>
+<sourceObjName>NOMBRE</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>120 CHAR</dataTypeSize>
+<ownDataTypeParameters>120 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TELEFONO" id="12C47296-7D83-0F99-7AD5-D39777D20FF9">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>CENTROS_ACOPIO</sourceObjSchema>
+<sourceObjName>TELEFONO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ZONA" id="00F25713-ED03-F225-9D28-8C20F3D6FFFB">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>CENTROS_ACOPIO</sourceObjSchema>
+<sourceObjName>ZONA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="027375C6-7C60-650B-9AB1-176B5642FF18" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="CENTROS_ACOPIO_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008719</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="21440BFC-901E-DFF7-D38E-2B080D50F892"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="33D86F88-9C5F-80B5-BB93-37088D8B1056" name="UK_CENTRO_NOMBRE_ZONA">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UK_CENTRO_NOMBRE_ZONA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:31 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="108D5AE1-F5CF-64DC-FD9A-FC8E688F4D53"/>
+<colUsage columnID="00F25713-ED03-F225-9D28-8C20F3D6FFFB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BC643A50-9C58-3439-9774-EB10F9256995" name="UKFQENWFULC5WBOHD8D9HE2K5J8">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UKFQENWFULC5WBOHD8D9HE2K5J8</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:31 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CA90633C-7320-B20F-C6AF-F73CB7A517F1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5A5110EB-B407-8DA5-9D56-5798F376F77F" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="UK_CENTRO_NOMBRE_ZONA">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UK_CENTRO_NOMBRE_ZONA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="108D5AE1-F5CF-64DC-FD9A-FC8E688F4D53"/>
+<colUsage columnID="00F25713-ED03-F225-9D28-8C20F3D6FFFB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="070B8766-C95E-01E4-4057-13BD7D1A7E44" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="UKFQENWFULC5WBOHD8D9HE2K5J8">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>UKFQENWFULC5WBOHD8D9HE2K5J8</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CA90633C-7320-B20F-C6AF-F73CB7A517F1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1A1BCA82-60F7-4347-0577-7C2B7A83CE9D" name="FK_CENTRO_CUENTA">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:44:24 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CA90633C-7320-B20F-C6AF-F73CB7A517F1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

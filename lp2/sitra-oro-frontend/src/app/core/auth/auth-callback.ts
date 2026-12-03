@@ -127,7 +127,6 @@ export class AuthCallback implements OnInit {
     try {
       const rutaDestino = await this.auth.completarLogin(code, state);
       if (rutaDestino) {
-        this.cargando.set(false);
         await this.router.navigateByUrl(rutaDestino);
       }
     } catch (e: unknown) {

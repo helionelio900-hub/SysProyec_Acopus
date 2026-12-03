@@ -1,0 +1,118 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A1FC098D-1FEF-95AA-349D-59C82862CD57" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="REG_PONDERACION_LEY">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>REG_PONDERACION_LEY</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_REGISTRO" id="05D0967B-3106-C485-6E2A-BB3523B97555">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>REG_PONDERACION_LEY</sourceObjSchema>
+<sourceObjName>ID_REGISTRO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DAE8B21D-FB8A-9931-B390-E32453174D50" referredColumn="7B0E0D88-7E16-A0C3-9A19-1B4F16E26F6F"/>
+</associations>
+</Column>
+<Column name="NUMERO" id="C69060D4-2912-3CF8-42B3-F40F0787C7D2">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>REG_PONDERACION_LEY</sourceObjSchema>
+<sourceObjName>NUMERO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_LEY" id="4BC251C1-BD9A-0673-5DDF-8F6D22B10B46">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>REG_PONDERACION_LEY</sourceObjSchema>
+<sourceObjName>ID_LEY</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="439BA50E-CBC0-B724-A85D-78C848CB84DA" referredColumn="792AE2BE-E1F0-8005-EF2C-A3C5E5AE5329"/>
+</associations>
+</Column>
+<Column name="PESO" id="38561B83-A1BA-F60F-FEA8-CA586A9FCCD9">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>REG_PONDERACION_LEY</sourceObjSchema>
+<sourceObjName>PESO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<constraintName>SYS_C008863</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>3</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="PESO &gt; 0"/>
+<implementationDef dbType="Oracle Database 21c" definition="PESO &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,10,3</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B281EEE7-070D-C2F6-F0E6-EFD953E2F477" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="REG_PONDERACION_LEY_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008864</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="05D0967B-3106-C485-6E2A-BB3523B97555"/>
+<colUsage columnID="C69060D4-2912-3CF8-42B3-F40F0787C7D2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BDEA05DE-5E2B-F464-9F2F-43E8CF5580D2" name="SYS_C008865">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="05D0967B-3106-C485-6E2A-BB3523B97555"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E4C5CAA2-6974-8A00-6D2E-9BB1F338308E" name="SYS_C008866">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4BC251C1-BD9A-0673-5DDF-8F6D22B10B46"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

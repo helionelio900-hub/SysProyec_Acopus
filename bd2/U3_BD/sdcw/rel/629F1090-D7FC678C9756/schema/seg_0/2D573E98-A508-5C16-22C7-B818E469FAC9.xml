@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<SchemaObject class="oracle.dbtools.crest.model.design.relational.SchemaObject" name="BOMERP_APP" directorySegmentName="seg_0" id="2D573E98-A508-5C16-22C7-B818E469FAC9">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<importedID>456C8A4D-0A08-88A6-7675-2F1C03714AD7</importedID>
+</SchemaObject>

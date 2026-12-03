@@ -30,7 +30,8 @@
 
   /* Columna Derecha: Imagen Miro HD */
   .right-col{display:flex;flex-direction:column;align-items:center;justify-content:center}
-  .image-wrapper{position:relative;width:100%;max-height:510px;background:#ffffff;border-radius:12px;padding:8px;box-shadow:0 16px 40px rgba(0,0,0,.6), 0 0 0 1px rgba(242,183,54,.35);overflow:hidden;display:flex;flex-direction:column}
+  .image-wrapper{position:relative;width:100%;max-height:510px;background:#ffffff;border-radius:12px;padding:8px;box-shadow:0 16px 40px rgba(0,0,0,.6), 0 0 0 1px rgba(242,183,54,.35);overflow:hidden;display:flex;flex-direction:column;cursor:zoom-in;transition:transform .2s ease,box-shadow .2s ease}
+  .image-wrapper:hover{transform:translateY(-3px) scale(1.01);box-shadow:0 24px 50px rgba(0,0,0,.8), 0 0 0 2px rgba(242,183,54,.6)}
   .image-wrapper img{width:100%;height:auto;max-height:450px;object-fit:contain;border-radius:6px;display:block}
   .image-badge{margin-top:8px;padding:6px 12px;background:#f8fafc;border-top:1px solid #e2e8f0;display:flex;justify-content:space-between;align-items:center}
   .image-badge span{font-size:11px;font-weight:600;color:#0f172a}
@@ -45,7 +46,7 @@
     <img class="upeu" src="assets/upeu.png" alt="Universidad Peruana Unión">
     <div class="career">
       <img src="assets/ingenieria-sistemas.png" alt="Ingeniería de Sistemas">
-      <div><small>Escuela Profesional de</small><b>Ingeniería de Sistemas</b></div>
+      <div><small>🔍 Clic para Zoom HD</small><b>Ingeniería de Sistemas</b></div>
     </div>
   </header>
 
@@ -82,11 +83,11 @@
 
     <!-- Imagen Miro HD -->
     <div class="right-col">
-      <div class="image-wrapper">
+      <div class="image-wrapper" title="Clic para ampliar este diagrama en pantalla completa (Zoom HD)">
         <img src="assets/sesion3_03_liquidacion_mayorista.png" alt="Transformación de Clases a Java y Base de Datos Oracle XE en Miro">
         <div class="image-badge">
           <span>Decisiones de Diseño ➔ Java ➔ Oracle XE DDL</span>
-          <small>Evidencia Oficial Miro</small>
+          <small>🔍 Clic para Zoom HD</small>
         </div>
       </div>
     </div>
@@ -98,5 +99,35 @@
     <span class="brand">SITRA-ORO · ADS UNIDAD II</span>
   </footer>
 </section>
+<script>
+(() => {
+  document.querySelectorAll('.image-wrapper').forEach(w => {
+    w.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const img = w.querySelector('img');
+      const title = w.querySelector('.image-badge span')?.textContent || 'Diagrama HD';
+      if (img) {
+        window.parent.postMessage({ type: 'OPEN_ZOOM', src: img.src, title }, '*');
+      }
+    });
+  });
+
+  document.querySelectorAll('.dots i').forEach((dot, index) => {
+    dot.style.cursor = 'pointer';
+    dot.setAttribute('role', 'button');
+    dot.setAttribute('aria-label', 'Ir a diapositiva ' + (index + 1));
+    dot.addEventListener('click', () => {
+      window.parent.postMessage({ type: 'GOTO_SLIDE', index: index }, '*');
+    });
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if (['ArrowRight', 'ArrowLeft', 'ArrowUp', 'ArrowDown', 'PageDown', 'PageUp', ' ', 'f', 'F', 'Escape', '+', '-', '0'].includes(e.key)) {
+      window.parent.postMessage({ type: 'SLIDE_KEYDOWN', key: e.key }, '*');
+    }
+  });
+})();
+</script>
 </body>
 </html>

@@ -1,0 +1,31 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<UserOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UserOraclev10g" name="BOMERP_APP" directorySegmentName="seg_0" id="E3FDD1D5-46A1-6A2E-4D1F-8CF71DBCFB54">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjName>BOMERP_APP</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:27 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<schemaObject>2D573E98-A508-5C16-22C7-B818E469FAC9</schemaObject>
+<defTableSpace>91C2FFAA-59CC-2BB9-641A-C3222E1AC15E</defTableSpace>
+<privileges>CREATE SESSION</privileges>
+<profile>DEFAULT</profile>
+<quotaItems>
+<QuotaItem class="oracle.dbtools.crest.model.design.storage.oracle.v10g.QuotaItemOraclev10g" name="QuotaItem1" id="74A73934-5831-B811-8129-DED8DCDD71B2">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:44:24 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<tableSpace>91C2FFAA-59CC-2BB9-641A-C3222E1AC15E</tableSpace>
+</QuotaItem>
+<QuotaItem class="oracle.dbtools.crest.model.design.storage.oracle.v10g.QuotaItemOraclev10g" name="QuotaItem2" id="404E13FF-173F-93FD-6197-AEB4CE2FF7A5">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:44:24 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<tableSpace>4E7C878C-122E-8A65-A09F-D02F2D5C437A</tableSpace>
+</QuotaItem>
+<QuotaItem class="oracle.dbtools.crest.model.design.storage.oracle.v10g.QuotaItemOraclev10g" name="QuotaItem3" id="BB1034F7-DFEF-F406-D1C3-6ED692A56FF3">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:44:24 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+</QuotaItem>
+</quotaItems>
+</UserOraclev10g>

@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="22E1C692-D892-177D-1EC6-D13DCFCC9827" containerWithKeyObject="B43059B4-1C78-34E2-9C98-17F5912C1C72" localFKIndex="BC20DEE1-57C9-85EB-22D9-BCA5AD5791FC" name="FK_PRESTAMO_COMPRA">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>FK_PRESTAMO_COMPRA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<referredTableLongName>BOMERP_APP.COMPRAS_G2</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>4A38532E-EBBA-8BAF-39E7-DC7850DAA3D3</referredTableID>
+<keyObject>60A40B9A-2091-8ED8-39B4-6821B2332AEE</keyObject>
+<referredKeyID>60A40B9A-2091-8ED8-39B4-6821B2332AEE</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>ID_COMPRA_G2</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

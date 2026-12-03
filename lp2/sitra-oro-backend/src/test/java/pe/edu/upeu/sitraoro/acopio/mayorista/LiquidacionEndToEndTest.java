@@ -83,9 +83,9 @@ class LiquidacionEndToEndTest {
                         .with(jwt().authorities(new SimpleGrantedAuthority("ROLE_G1_MAYORISTA"))))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.content").isArray())
-                .andExpect(jsonPath("$.totalElements").isNumber())
-                .andExpect(jsonPath("$.totalPages").isNumber())
-                .andExpect(jsonPath("$.size").value(10));
+                .andExpect(jsonPath("$.page.totalElements").isNumber())
+                .andExpect(jsonPath("$.page.totalPages").isNumber())
+                .andExpect(jsonPath("$.page.size").value(10));
 
         // 2. Verificar agregado del servidor (/resumen)
         mockMvc.perform(get("/api/v1/mayorista/liquidaciones/resumen")

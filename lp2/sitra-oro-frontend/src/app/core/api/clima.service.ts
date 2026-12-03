@@ -10,12 +10,66 @@ export interface Clima {
   temperatura: number | null;
   esDia: boolean;
   lugar: string;
+  /** Probabilidad de lluvia de la hora actual (0-100), si el pronóstico la trae. */
+  probabilidadLluvia?: number | null;
   /** 'gps' cuando viene de la ubicación del minero; 'referencia' cuando se usa La Rinconada. */
   fuente: 'gps' | 'referencia' | 'demo';
 }
 
 interface RespuestaOpenMeteo {
-  current?: { temperature_2m?: number; weather_code?: number; is_day?: number };
+  current?: { time?: string; temperature_2m?: number; weather_code?: number; is_day?: number; precipitation?: number };
+  hourly?: Record<string, (number | string | null)[]>;
+}
+
+/**
+ * Modelos meteorológicos que se comparan. Ninguno acierta siempre en el altiplano: si al menos dos ven
+ * lluvia, nieve o granizo en la hora actual, se muestra eso aunque el modelo principal diga "nublado".
+ */
+const MODELOS = ['best_match', 'gfs_seamless', 'jma_seamless', 'ukmo_seamless', 'icon_seamless'];
+const MINIMO_MODELOS_CON_PRECIPITACION = 2;
+
+/** Códigos WMO de llovizna, lluvia, nieve, granizo o tormenta. */
+function esPrecipitacion(codigo: number): boolean {
+  return (codigo >= 51 && codigo <= 67) || (codigo >= 71 && codigo <= 77) || (codigo >= 80 && codigo <= 86) || codigo >= 95;
+}
+
+/** Gravedad para elegir el fenómeno que se dibuja cuando los modelos no coinciden. */
+function gravedad(codigo: number): number {
+  if (codigo >= 95) return 6;
+  if ((codigo >= 71 && codigo <= 77) || codigo === 85 || codigo === 86 || codigo === 66 || codigo === 67) return 5;
+  if ((codigo >= 61 && codigo <= 65) || (codigo >= 80 && codigo <= 82)) return 4;
+  if (codigo >= 51 && codigo <= 57) return 3;
+  return 0;
+}
+
+/**
+ * Combina los modelos de la hora actual. Devuelve el código a mostrar (el del modelo principal si nadie ve
+ * precipitación) y la probabilidad de lluvia del modelo principal.
+ */
+function combinarModelos(r: RespuestaOpenMeteo): { codigo: number; probabilidad: number | null } {
+  const principal = r.current?.weather_code ?? 3;
+  const horas = r.hourly?.['time'] as string[] | undefined;
+  const hora = r.current?.time ? `${r.current.time.slice(0, 13)}:00` : null;
+  const i = horas && hora ? horas.indexOf(hora) : -1;
+  if (i < 0) return { codigo: principal, probabilidad: null };
+  const precipitan: number[] = [];
+  for (const modelo of MODELOS) {
+    const codigo = r.hourly?.[`weather_code_${modelo}`]?.[i];
+    const mm = r.hourly?.[`precipitation_${modelo}`]?.[i];
+    if (typeof codigo !== 'number') continue;
+    if (esPrecipitacion(codigo) || (typeof mm === 'number' && mm >= 0.1)) precipitan.push(esPrecipitacion(codigo) ? codigo : 51);
+  }
+  const prob = r.hourly?.['precipitation_probability_best_match']?.[i];
+  const probabilidad = typeof prob === 'number' ? prob : null;
+  if (esPrecipitacion(principal)) return { codigo: principal, probabilidad };
+  if (precipitan.length >= MINIMO_MODELOS_CON_PRECIPITACION) {
+    // Se elige el fenómeno que más modelos ven; a igualdad, el más intenso.
+    const conteo = new Map<number, number>();
+    for (const c of precipitan) conteo.set(gravedad(c), (conteo.get(gravedad(c)) ?? 0) + 1);
+    const [nivel] = [...conteo.entries()].sort((a, b) => b[1] - a[1] || b[0] - a[0])[0];
+    return { codigo: precipitan.find((c) => gravedad(c) === nivel)!, probabilidad };
+  }
+  return { codigo: principal, probabilidad };
 }
 
 /** Localidades mineras y ciudades de Puno para nombrar la ubicación sin enviar datos a terceros. */
@@ -136,14 +190,17 @@ export class ClimaService {
     const url = 'https://api.open-meteo.com/v1/forecast';
     this.http.get<RespuestaOpenMeteo>(url, {
       params: { latitude: lat.toFixed(4), longitude: lon.toFixed(4),
-        current: 'temperature_2m,weather_code,is_day', timezone: 'auto' },
+        current: 'temperature_2m,weather_code,is_day,precipitation',
+        hourly: 'weather_code,precipitation,precipitation_probability',
+        models: MODELOS.join(','), past_hours: '1', forecast_hours: '2', timezone: 'auto' },
     }).subscribe({
       next: (r) => {
         const actual = r.current;
         if (!actual || actual.weather_code === undefined) return;
-        const { tipo, descripcion } = interpretar(actual.weather_code);
+        const { codigo, probabilidad } = combinarModelos(r);
+        const { tipo, descripcion } = interpretar(codigo);
         this.clima.set({ tipo, descripcion, temperatura: actual.temperature_2m ?? null,
-          esDia: actual.is_day !== 0, lugar, fuente });
+          esDia: actual.is_day !== 0, lugar, fuente, probabilidadLluvia: probabilidad });
       },
       // Sin conexión o API caída: el inicio se queda con la foto, sin efectos.
       error: () => undefined,

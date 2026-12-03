@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F75CE0D3-2C61-B6CD-D518-F12F61F796CA" containerWithKeyObject="0B1888EF-CCF7-56FF-4CAB-1AA48B30324B" localFKIndex="C69EB499-2DA4-50D0-C48F-9C96BAD18A26" name="FK_G2_LIQUIDACION_G1">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>FK_G2_LIQUIDACION_G1</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<referredTableLongName>BOMERP_APP.LIQUIDACIONES_G1</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>7A0E127F-106A-F479-2ADC-304E9451BA51</referredTableID>
+<keyObject>3B828D16-98B0-BC90-2013-8F8D0135D7F3</keyObject>
+<referredKeyID>3B828D16-98B0-BC90-2013-8F8D0135D7F3</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>ID_LIQUIDACION_G1</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

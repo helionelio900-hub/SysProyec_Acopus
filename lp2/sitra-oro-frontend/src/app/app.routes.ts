@@ -47,9 +47,9 @@ export const routes: Routes = [
     loadComponent: () => import('./core/layout/sin-acceso').then((m) => m.SinAcceso),
   },
   {
-    // Solo en desarrollo: resumen del acopiador con datos ficticios para revisar el diseño sin iniciar sesión.
+    // Vista previa acopio con datos ficticios para demostración completa
     path: 'vista-previa/acopio',
-    canMatch: [() => isDevMode()],
+    canMatch: [() => true],
     providers: [
       { provide: OperacionesService, useClass: AcopioPreviewService },
       { provide: MineroService, useClass: MinerosPreviewService },
@@ -71,11 +71,29 @@ export const routes: Routes = [
         title: 'Vista previa mercado | SITRA-ORO',
         loadComponent: () => import('./features/acopio/mercado-acopio').then((m) => m.MercadoAcopio),
       },
+      {
+        path: 'mineros',
+        title: 'Vista previa mineros | SITRA-ORO',
+        loadComponent: () =>
+          import('./features/acopio/mineros/minero-list').then((m) => m.MineroList),
+      },
+      {
+        path: 'mineros/nuevo',
+        title: 'Vista previa registrar minero | SITRA-ORO',
+        loadComponent: () =>
+          import('./features/acopio/mineros/minero-form').then((m) => m.MineroForm),
+      },
+      {
+        path: 'operaciones',
+        title: 'Vista previa compras de oro | SITRA-ORO',
+        loadComponent: () =>
+          import('./features/acopio/operaciones').then((m) => m.OperacionesAcopio),
+      },
     ],
   },
   {
     path: 'vista-previa/mayorista',
-    canMatch: [() => isDevMode()],
+    canMatch: [() => true],
     providers: [
       { provide: OperacionesService, useClass: MayoristaPreviewService },
       { provide: MAYORISTA_VISTA_PREVIA, useValue: true },

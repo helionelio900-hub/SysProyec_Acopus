@@ -28,7 +28,7 @@
           }
         </svg>
         @if (clima(); as c) {
-          <span><strong>{{ c.lugar }}</strong>@if (temperatura()) { · {{ temperatura() }} } · {{ c.descripcion }}</span>
+          <span><strong>{{ c.lugar }}</strong>@if (temperatura()) { · {{ temperatura() }} } · {{ c.descripcion }}@if ((c.probabilidadLluvia ?? 0) >= 40 && (c.tipo === 'despejado' || c.tipo === 'nublado' || c.tipo === 'niebla')) { · {{ c.probabilidadLluvia }} % de lluvia }</span>
         } @else {
           <span><strong>La Rinconada</strong> · consultando el clima…</span>
         }

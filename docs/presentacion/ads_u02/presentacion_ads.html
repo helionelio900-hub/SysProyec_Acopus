@@ -20,8 +20,41 @@
     <div class="help" aria-hidden="true">
       <span>← →</span>
       <span>F · pantalla completa</span>
+      <span>🔍 Clic en imagen · Zoom HD</span>
     </div>
   </main>
+
+  <!-- MODAL LIGHTBOX DE ZOOM INTERACTIVO -->
+  <div id="zoomModal" class="zoom-modal" aria-hidden="true">
+    <div class="zoom-modal__backdrop" id="zoomBackdrop"></div>
+    <div class="zoom-modal__container">
+      <div class="zoom-modal__toolbar">
+        <div class="zoom-modal__title-box">
+          <span class="zoom-modal__icon">🔍</span>
+          <span class="zoom-modal__title" id="zoomTitle">Diagrama de Alta Definición</span>
+        </div>
+        <div class="zoom-modal__actions">
+          <button id="zoomOutBtn" class="zoom-btn" type="button" title="Alejar (-)">−</button>
+          <span id="zoomLevelText" class="zoom-level">100%</span>
+          <button id="zoomInBtn" class="zoom-btn" type="button" title="Acercar (+)">+</button>
+          <button id="zoomResetBtn" class="zoom-btn" type="button" title="Restablecer (100%)">⟲</button>
+          <button id="zoomCloseBtn" class="zoom-btn zoom-btn--close" type="button" title="Cerrar (Esc)">✕</button>
+        </div>
+      </div>
+      <div class="zoom-modal__viewport" id="zoomViewport">
+        <img id="zoomImage" src="" alt="Vista ampliada" draggable="false">
+      </div>
+      <div class="zoom-modal__hint">
+        <span>Rueda del mouse: Zoom in/out</span>
+        <span>•</span>
+        <span>Arrastra con el mouse para desplazarte</span>
+        <span>•</span>
+        <span>Doble clic: alternar 2x</span>
+        <span>•</span>
+        <span>Esc o ✕ para cerrar</span>
+      </div>
+    </div>
+  </div>
   <script src="presentacion_ads.js"></script>
 </body>
 </html>

@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="2FE5A157-DD9C-E945-C1B5-E5BB41059147" containerWithKeyObject="3BEE9F8E-A49C-51DC-2A00-BA8500A3EDF7" localFKIndex="329B24FC-3A64-E9E8-79D2-A3C827267054" name="FK2D3L12T6P1AQH7LCOIU2WBCW9">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>FK2D3L12T6P1AQH7LCOIU2WBCW9</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<referredTableLongName>BOMERP_APP.CENTROS_ACOPIO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>5E1A7F4E-416C-2A2E-CCDD-D3691CF69768</referredTableID>
+<keyObject>027375C6-7C60-650B-9AB1-176B5642FF18</keyObject>
+<referredKeyID>027375C6-7C60-650B-9AB1-176B5642FF18</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_CENTRO_ACOPIO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

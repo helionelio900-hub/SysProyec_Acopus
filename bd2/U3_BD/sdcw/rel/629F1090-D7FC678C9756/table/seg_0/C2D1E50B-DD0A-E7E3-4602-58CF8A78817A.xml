@@ -1,0 +1,135 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C2D1E50B-DD0A-E7E3-4602-58CF8A78817A" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="SOL_ENTREGA_PARTIDA">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SOL_ENTREGA_PARTIDA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_SOLICITUD" id="15631FA6-D3CC-35BD-F777-4AD98670094C">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>SOL_ENTREGA_PARTIDA</sourceObjSchema>
+<sourceObjName>ID_SOLICITUD</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="66E41FB5-E6B6-ECB2-BD18-9F524F3C2F44" referredColumn="0E90B333-2991-5BE5-35A9-89FB2AF0AF78"/>
+</associations>
+</Column>
+<Column name="NUMERO" id="6E2C9B8B-8D66-5149-A8C0-0BBAE0BE5F32">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>SOL_ENTREGA_PARTIDA</sourceObjSchema>
+<sourceObjName>NUMERO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COLOR" id="BE3DA67E-64DF-1004-022C-B775618738ED">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>SOL_ENTREGA_PARTIDA</sourceObjSchema>
+<sourceObjName>COLOR</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<constraintName>SYS_C008835</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;ROJO&apos;" description=""/>
+<valueDef value="&apos;VERDE&apos;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>5 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PESO_CRUDO" id="84E515D8-71B9-C6B9-F213-D07D018628B2">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>SOL_ENTREGA_PARTIDA</sourceObjSchema>
+<sourceObjName>PESO_CRUDO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<constraintName>SYS_C008836</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<dataTypeScale>3</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="PESO_CRUDO &gt; 0"/>
+<implementationDef dbType="Oracle Database 21c" definition="PESO_CRUDO &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,15,3</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PESO_ESTIMADO" id="632EDA7C-4B04-8732-8788-59F2052DF739">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>SOL_ENTREGA_PARTIDA</sourceObjSchema>
+<sourceObjName>PESO_ESTIMADO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<dataTypeScale>3</dataTypeScale>
+<ownDataTypeParameters>,15,3</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F06F876F-B744-B027-E7E6-2FFBF8760594" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="SOL_ENTREGA_PARTIDA_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008838</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="15631FA6-D3CC-35BD-F777-4AD98670094C"/>
+<colUsage columnID="6E2C9B8B-8D66-5149-A8C0-0BBAE0BE5F32"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1A36AA8D-3D49-2F20-852F-751DFADCDB12" name="SYS_C008839">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="15631FA6-D3CC-35BD-F777-4AD98670094C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_SOL_PESOS" directorySegmentName="seg_0" id="E7171CD4-C469-B7B3-042C-76D8D7C9EA51">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>CK_SOL_PESOS</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<rule><![CDATA[PESO_ESTIMADO > 0 AND PESO_ESTIMADO <= PESO_CRUDO]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

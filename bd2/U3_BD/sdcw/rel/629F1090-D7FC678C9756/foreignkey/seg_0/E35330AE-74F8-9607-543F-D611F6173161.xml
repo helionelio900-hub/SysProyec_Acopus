@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E35330AE-74F8-9607-543F-D611F6173161" containerWithKeyObject="96E82995-C3BA-6394-5E82-A5C598A41B3A" localFKIndex="F4FAAC26-A17C-01D1-3947-04604146F261" name="SYS_C008847">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008847</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<referredTableLongName>BOMERP_APP.LOTES_EXPORTACION</referredTableLongName>
+<deleteRule>CASCADE</deleteRule>
+<referredTableID>DDA73D21-718C-258A-710F-3BC7E4A1628A</referredTableID>
+<keyObject>C44EE1B4-354E-3850-D306-29C330DD4DF7</keyObject>
+<referredKeyID>C44EE1B4-354E-3850-D306-29C330DD4DF7</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_LOTE</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

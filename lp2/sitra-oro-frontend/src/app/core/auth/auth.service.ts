@@ -19,6 +19,32 @@ export interface UsuarioSesion {
 const STORAGE_KEY_VERIFIER = 'sitraoro.pkce_verifier';
 const STORAGE_KEY_STATE = 'sitraoro.oauth_state';
 const STORAGE_KEY_DESTINO = 'sitraoro.destino_pendiente';
+const STORAGE_KEY_TOKEN = 'sitraoro.token';
+const STORAGE_KEY_REFRESH = 'sitraoro.refresh_token';
+
+function obtenerTokenInicial(): string | null {
+  if (typeof sessionStorage !== 'undefined') {
+    const s = sessionStorage.getItem(STORAGE_KEY_TOKEN);
+    if (s) return s;
+  }
+  if (typeof localStorage !== 'undefined') {
+    const l = localStorage.getItem(STORAGE_KEY_TOKEN);
+    if (l) return l;
+  }
+  return null;
+}
+
+function obtenerRefreshInicial(): string | null {
+  if (typeof sessionStorage !== 'undefined') {
+    const s = sessionStorage.getItem(STORAGE_KEY_REFRESH);
+    if (s) return s;
+  }
+  if (typeof localStorage !== 'undefined') {
+    const l = localStorage.getItem(STORAGE_KEY_REFRESH);
+    if (l) return l;
+  }
+  return null;
+}
 
 /**
  * Decodifica el payload JWT usando atob nativo UTF-8 (S11 - Paso 3.5).
@@ -72,11 +98,18 @@ export function decodificarJwtPayload(token: string | null): UsuarioSesion | nul
 export class AuthService {
   private readonly router = inject(Router);
 
-  // Tokens viven ÚNICAMENTE en memoria volátil de Angular Signals (Cero almacenamiento en disco/storage)
-  readonly token = signal<string | null>(null);
-  readonly refreshToken = signal<string | null>(null);
+  // Tokens viven en Signals y se sincronizan con Storage para preservar la sesión en recarga (F5)
+  readonly token = signal<string | null>(obtenerTokenInicial());
+  readonly refreshToken = signal<string | null>(obtenerRefreshInicial());
 
   private promesaRefrescoEnCurso: Promise<string | null> | null = null;
+  private loginEnCurso = false;
+  private loginCompletadoEn = 0;
+
+  /** Cooldown de 10s: evita que un 401 post-login dispare otro ciclo de redirección */
+  enCooldownPostLogin(): boolean {
+    return Date.now() - this.loginCompletadoEn < 10_000;
+  }
 
   readonly usuario = computed<UsuarioSesion | null>(() => decodificarJwtPayload(this.token()));
   readonly rol = computed<RolSitra | undefined>(() => this.usuario()?.rolSitra);
@@ -108,11 +141,18 @@ export class AuthService {
    * Almacena verifier y state de forma efímera durante la redirección.
    */
   async iniciarLogin(destino?: string): Promise<void> {
-    const { codeVerifier, codeChallenge, state } = await generarPkce();
+    if (typeof window !== 'undefined' && window.location.pathname.startsWith('/vista-previa')) {
+      console.warn('[AuthService] Bloqueado iniciarLogin en vista previa:', destino);
+      return;
+    }
+    if (this.loginEnCurso) return;
+    this.loginEnCurso = true;
+    try {
+      const { codeVerifier, codeChallenge, state } = await generarPkce();
 
     sessionStorage.setItem(STORAGE_KEY_VERIFIER, codeVerifier);
     sessionStorage.setItem(STORAGE_KEY_STATE, state);
-    if (destino) {
+    if (destino && destino.startsWith('/') && !destino.startsWith('//')) {
       sessionStorage.setItem(STORAGE_KEY_DESTINO, destino);
     } else {
       sessionStorage.removeItem(STORAGE_KEY_DESTINO);
@@ -130,6 +170,10 @@ export class AuthService {
     });
 
     window.location.href = `${keycloak.issuer}/protocol/openid-connect/auth?${params.toString()}`;
+    } catch (e) {
+      this.loginEnCurso = false;
+      throw e;
+    }
   }
 
   /**
@@ -181,11 +225,13 @@ export class AuthService {
     }
 
     const data = await resp.json();
+    this.loginEnCurso = false;
+    this.loginCompletadoEn = Date.now();
     this.guardarTokens(data.access_token, data.refresh_token);
 
     const destino = sessionStorage.getItem(STORAGE_KEY_DESTINO);
     sessionStorage.removeItem(STORAGE_KEY_DESTINO);
-    if (destino) return destino;
+    if (destino && destino.startsWith('/') && !destino.startsWith('//')) return destino;
 
     return this.rutaPorDefectoSegunRol();
   }
@@ -265,7 +311,18 @@ export class AuthService {
   }
 
   guardarTokens(accessToken: string, refreshToken?: string): void {
-    // Tokens viven EXCLUSIVAMENTE en memoria volátil de Signals
+    if (typeof sessionStorage !== 'undefined') {
+      sessionStorage.setItem(STORAGE_KEY_TOKEN, accessToken);
+      if (refreshToken) {
+        sessionStorage.setItem(STORAGE_KEY_REFRESH, refreshToken);
+      }
+    }
+    if (typeof localStorage !== 'undefined') {
+      localStorage.setItem(STORAGE_KEY_TOKEN, accessToken);
+      if (refreshToken) {
+        localStorage.setItem(STORAGE_KEY_REFRESH, refreshToken);
+      }
+    }
     this.token.set(accessToken);
     if (refreshToken) {
       this.refreshToken.set(refreshToken);
@@ -273,10 +330,17 @@ export class AuthService {
   }
 
   limpiar(): void {
+    this.loginEnCurso = false;
     if (typeof sessionStorage !== 'undefined') {
       sessionStorage.removeItem(STORAGE_KEY_VERIFIER);
       sessionStorage.removeItem(STORAGE_KEY_STATE);
       sessionStorage.removeItem(STORAGE_KEY_DESTINO);
+      sessionStorage.removeItem(STORAGE_KEY_TOKEN);
+      sessionStorage.removeItem(STORAGE_KEY_REFRESH);
+    }
+    if (typeof localStorage !== 'undefined') {
+      localStorage.removeItem(STORAGE_KEY_TOKEN);
+      localStorage.removeItem(STORAGE_KEY_REFRESH);
     }
     this.token.set(null);
     this.refreshToken.set(null);

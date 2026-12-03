@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="EE670F62-4316-C818-1FBE-DC104636BC74" containerWithKeyObject="B43059B4-1C78-34E2-9C98-17F5912C1C72" localFKIndex="19CE027B-A8EC-4B3C-102B-A70A1BD5731C" name="FK_PRESTAMO_MINERO">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>FK_PRESTAMO_MINERO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<referredTableLongName>BOMERP_APP.MINEROS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>0CAE0272-6EF9-D4E2-938B-A35C49F8A790</referredTableID>
+<keyObject>4A7943F8-82D3-99EB-A0DA-96B7E0B9758B</keyObject>
+<referredKeyID>4A7943F8-82D3-99EB-A0DA-96B7E0B9758B</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_MINERO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -29,7 +29,44 @@ export class MayoristaPreviewService {
     pesoDeclaradoG: i ? 50 : 120, pesoRojoSinFundirG: i ? 30 : 70, pesoVerdeSinFundirG: i ? 20 : 50,
     pesoFundidoG: 0, subtotal: null, adelanto: 0, total: 0, detalles: [],
   }));
-  private lotesLeyDemo: LoteExportacion[] = [];
+  private lotesLeyDemo: LoteExportacion[] = [
+    {
+      idLote: 951,
+      fecha: '2026-11-08',
+      estado: 'PREPARADO',
+      fechaPreparacion: '2026-11-08',
+      pesoTotalFundidoG: 1250.450,
+      partidas: [],
+      recepciones: [
+        {
+          idRecepcion: 101,
+          nombreAcopiador: 'Acopio Central La Rinconada',
+          pesoRojoG: 750.200,
+          pesoVerdeG: 500.250,
+          pesoFundidoG: 1250.450,
+          leyes: [{ ley: 92.5, pesoFundidoG: 1250.450 }]
+        }
+      ]
+    },
+    {
+      idLote: 952,
+      fecha: '2026-11-09',
+      estado: 'BORRADOR',
+      fechaPreparacion: '2026-11-09',
+      pesoTotalFundidoG: 840.120,
+      partidas: [],
+      recepciones: [
+        {
+          idRecepcion: 102,
+          nombreAcopiador: 'Acopio San Francisco Lunar',
+          pesoRojoG: 480.000,
+          pesoVerdeG: 360.120,
+          pesoFundidoG: 840.120,
+          leyes: [{ ley: 89.8, pesoFundidoG: 840.120 }]
+        }
+      ]
+    }
+  ];
   recepcionesPorLey(): Observable<RecepcionLey[]> { return of(structuredClone(this.recepcionesLeyDemo)); }
   calcularRecepcionLey(request: GuardarRecepcionLey): Observable<CalculoLey> {
     const ids = new Set(request.detalles.map(p => p.ley));

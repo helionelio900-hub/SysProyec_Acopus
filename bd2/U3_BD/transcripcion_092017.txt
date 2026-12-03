@@ -1,0 +1,61 @@
+[00:00 - 00:08] Por ejemplo, mira, si el negocio, mira, cada día de Plaza Vela o el banco, tendrássele cada día, ¿no?
+[00:08 - 00:09] Porque tiene un vídeo en la media.
+[00:09 - 00:12] Ya, un vídeo en la media de transacciones, ¿no?
+[00:12 - 00:14] Ya, pero me voy a decir, ya voy a hablar desde la media noche.
+[00:14 - 00:17] ¿Qué es eso?
+[00:17 - 00:20] Mire, desde transacciones, desde un solo hasta hasta 500, ¿no?
+[00:20 - 00:25] N, acá, todo el país, es un cabo, ¿no?
+[00:25 - 00:28] Ahí se usa cada, de repente, cada día, ¿no?
+[00:28 - 00:35] ahora la pregunta es, esos barcares que hay sacado, de ayer no domingo ya, desde domingo
+[00:35 - 00:43] día 0 de hoy, le hemos sacado a media noche, a las 10 o 11 de la noche, ¿cuánto pensará
+[00:43 - 00:53] a ese barcares? Les voy a les puedo preguntar ¿cuánto tiempo tengo que guardar ese barcares?
+[00:53 - 00:58] mensualmente puede ser docentre.
+[00:58 - 01:00] Yo siento que...
+[01:00 - 01:04] O incluso puedes decirme otros, en casa del yape,
+[01:04 - 01:08] saco backup y lo restauro ya en otro lado ya está operativo,
+[01:08 - 01:11] no es que solo saco backup, lo saco backup
+[01:11 - 01:14] y inmediatamente lo restauro en otro entorno,
+[01:14 - 01:18] será de revisión, de auditoría, no se pedizan.
+[01:18 - 01:21] Claro, no hace, no nadie consulta ahí,
+[01:21 - 01:29] Ahora ya hace transacciones, más que el vacao del restaurador ya está funcionando ahí, puede ser el caso del banco
+[01:29 - 01:35] Ahora, otra pregunta al aire, ¿cuánto tiempo debe guardar ese vacao?
+[01:35 - 01:40] Digamos, digamos pesa este, 500 megan un poquito ¿no?
+[01:40 - 01:45] Pero ya pesa y tiene ese, del yaque ¿no?
+[01:45 - 01:48] Voy a hacer una exageración
+[01:48 - 01:52] si ese vacao yo saco el diario y está bien
+[01:55 - 01:58] debo guardar todos los vacabs
+[01:59 - 02:02] ejemplo, tenemos a todo noviembre ya
+[02:02 - 02:04] día 1, día 2, día 3
+[02:04 - 02:06] tengo 30 vacabs no
+[02:06 - 02:09] 500 megas cada uno, ¿cuánto pesa todo ya?
+[02:12 - 02:15] 15 días en aproximado
+[02:15 - 02:19] ¿Dónde lo guarda?
+[02:24 - 02:27] Es un disco duro, ¿no?
+[02:27 - 02:30] Es un disco duro más, en la práctica.
+[02:30 - 02:35] Pero lo que voy, esos 15 días que ocupo, no te ocupa el espacio.
+[02:37 - 02:41] Todos los días tengo que cerrar de acá porque eso es lo mejor.
+[02:41 - 02:44] Está bien desde un punto de vista.
+[02:44 - 02:49] Pero tendrás el suficiente espacio para gestionar toda esa información?
+[02:51 - 02:55] Vaya. En los primeros vacuars, sí, pues, no, 500,000, no, pues nada.
+[02:56 - 03:00] Pero si eso hace un mes, dos meses, entonces, se va a llenar con el escoguro, ¿no?
+[03:01 - 03:02] ¿Y dónde va a hacer eso?
+[03:02 - 03:05] Y uno que sigue el día, no puede ni moverte, ni portar ni para adelante.
+[03:06 - 03:08] Esos criterios tienen que ver, ¿no?
+[03:08 - 03:16] No solo es acercar Bacab y los de esas empresas grandes, transacciones grandes, masivas mejor dicho,
+[03:16 - 03:19] tienes que ir de frente a restaurar, no?
+[03:19 - 03:26] No habrá transacciones de ahí que ya está funcionando, un servidor, digamos, alterno.
+[03:26 - 03:29] Más que cambiar, ya poner un alterno ahí.
+[03:29 - 03:31] ¿Qué funciona?
+[03:31 - 03:36] En medio, ¿por qué transacciones de Bacab y de Bacab no funcionan?
+[03:36 - 04:05] Hoy día vamos a sacar un bacán, vamos a estar funcionados o no, fácil que tres registros no sé qué cosa ocurrirá y no se puede resolver, o si lo sacó, ahora el estado no quiere, a nosotros nos va a funcionar pues, cuántos datos tiene tu proyecto, 10,000 litros, cuántos datos, si tu estado son 10, tiene 5 datos, menos datos, rapidito lo saca el bacán y no pasa nada,
+[04:05 - 04:12] porque no se torna, así estamos haciendo, ¿eh?, ¿tú eres de ahí?, ¿se estema de ahí?
+[04:12 - 04:16] y ahí no hace algo de fútbol, combina ahí
+[04:16 - 04:22] igual, ¿no?, voy a hacer una exageración, ¿no?, tiene 15 tablas y solo tiene 10 registros
+[04:22 - 04:24] en todos los pruebas que he hecho, ¿sabes?
+[04:24 - 04:27] sácalas de vacas, se han pedido y lo vas a acarver, ¿no?
+[04:27 - 04:32] bueno, sabe, ya está, ha demorado por claro, por su mágina de alente, mis mujeres
+[04:32 - 04:39] no hay pues no hay que fallar ahorita, pero cuando ya hay buena cantidad de trantas en registro
+[04:39 - 04:47] ya salió un poquito que, ahí recién se presenta la, los 5B
+[04:53 - 05:00] todo un detalle pero esos escenarios no lo tenemos ahorita, pues si se les da conocer ahorita
+[05:00 - 05:07] pero no lo manejamos, no estás descontro de eso, pero bueno, eso ya en un entorno de
+[05:07 - 05:18] producción se ocuro, tiene mucha, ¿qué se dice ahí? mucha diligencia en manejar ese momento,

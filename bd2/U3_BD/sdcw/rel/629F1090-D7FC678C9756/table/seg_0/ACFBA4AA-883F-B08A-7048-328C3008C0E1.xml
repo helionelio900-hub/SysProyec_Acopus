@@ -1,0 +1,259 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="ACFBA4AA-883F-B08A-7048-328C3008C0E1" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="ACOPIO_CAJA_MOVIMIENTOS">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>ACOPIO_CAJA_MOVIMIENTOS</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_MOVIMIENTO" id="32D20E5C-5251-F9FF-9FED-F71646B664B8">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>ACOPIO_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>ID_MOVIMIENTO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="ID_CENTRO_ACOPIO" id="CB604463-6896-4890-0E86-767AFA26E0FB">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>ACOPIO_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>ID_CENTRO_ACOPIO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FC202564-BBB9-48CA-CEF4-6F46F1F4EDF4" referredColumn="21440BFC-901E-DFF7-D38E-2B080D50F892"/>
+</associations>
+</Column>
+<Column name="FECHA" id="6C42FFCA-B6F6-9869-6359-F5117D327E6B">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>ACOPIO_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>FECHA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MONEDA" id="1D211BA1-A91C-4E70-0BBD-3319595D0177">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>ACOPIO_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>MONEDA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<constraintName>CK_CAJA_ACOPIO_MONEDA</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>3 BYTE</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="MONEDA = &apos;PEN&apos;"/>
+<implementationDef dbType="Oracle Database 21c" definition="MONEDA = &apos;PEN&apos;"/>
+</checkConstraint>
+<ownDataTypeParameters>3 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="INGRESO" id="D3DABCE8-5CAA-8C23-2429-5A4A3C37F97F">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>ACOPIO_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>INGRESO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ORIGEN" id="16D0EFD4-C235-5436-9FA8-50C641E789C5">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>ACOPIO_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>ORIGEN</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<constraintName>CK_CAJA_ACOPIO_ORIGEN</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;MANUAL&apos;" description=""/>
+<valueDef value="&apos;MAYORISTA&apos;" description=""/>
+<valueDef value="&apos;PAGO_COMPRA&apos;" description=""/>
+<valueDef value="&apos;PRESTAMO&apos;" description=""/>
+<valueDef value="&apos;SALDO_INICIAL&apos;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>15 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MONTO" id="9DBB2AC0-66C6-541F-CC84-E8F507CEA447">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>ACOPIO_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>MONTO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<constraintName>CK_CAJA_ACOPIO_MONTO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>16</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="MONTO &gt; 0"/>
+<implementationDef dbType="Oracle Database 21c" definition="MONTO &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,16,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CONCEPTO" id="668F371D-03BE-724A-C1CD-1E62DD5B768F">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>ACOPIO_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>CONCEPTO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_REFERENCIA" id="F3A50EB9-A51F-2BDD-6B2B-CC5BBCFEE704">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>ACOPIO_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>ID_REFERENCIA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ANULADO" id="4D6C0349-3818-342E-932E-9CD6FD15691E">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>ACOPIO_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>ANULADO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<defaultValue>FALSE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_CREACION" id="5C08CA0D-232C-3FFF-E418-BEB7D1EAEEAD">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>ACOPIO_CAJA_MOVIMIENTOS</sourceObjSchema>
+<sourceObjName>FECHA_CREACION</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<defaultValue>SYSTIMESTAMP</defaultValue>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="147973B3-C112-C878-182A-55FC31457C14" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="ACOPIO_CAJA_MOVIMIENTOS_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008913</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="32D20E5C-5251-F9FF-9FED-F71646B664B8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5DBBCC3E-B523-8A45-713D-CA667118E2D9" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="IX_CAJA_ACOPIO_CENTRO_FECHA">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>IX_CAJA_ACOPIO_CENTRO_FECHA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CB604463-6896-4890-0E86-767AFA26E0FB"/>
+<colUsage columnID="6C42FFCA-B6F6-9869-6359-F5117D327E6B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="04D760CA-77CF-A114-4C27-736CAC3B11D7" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="IX_CAJA_ACOPIO_REFERENCIA">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>IX_CAJA_ACOPIO_REFERENCIA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="16D0EFD4-C235-5436-9FA8-50C641E789C5"/>
+<colUsage columnID="F3A50EB9-A51F-2BDD-6B2B-CC5BBCFEE704"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3A656CC3-FB0D-1A34-B631-E2E5944B385D" name="FK_CAJA_ACOPIO_CENTRO">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CB604463-6896-4890-0E86-767AFA26E0FB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_CAJA_ACOPIO_ORIGEN_TIPO" directorySegmentName="seg_0" id="35E9D151-8352-4179-07A3-4E1ECDCF2F7B">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>CK_CAJA_ACOPIO_ORIGEN_TIPO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<rule><![CDATA[
+        (ORIGEN IN ('SALDO_INICIAL', 'MAYORISTA') AND INGRESO = TRUE) OR
+        (ORIGEN IN ('PAGO_COMPRA', 'PRESTAMO') AND INGRESO = FALSE AND MONEDA = 'PEN') OR
+        ORIGEN = 'MANUAL']]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

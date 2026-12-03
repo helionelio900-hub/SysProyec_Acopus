@@ -1,0 +1,168 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4A38532E-EBBA-8BAF-39E7-DC7850DAA3D3" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="COMPRAS_G2">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>COMPRAS_G2</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_COMPRA_G2" id="EB1C62CC-24F0-B267-EFBE-2B10BBC9E0FD">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>COMPRAS_G2</sourceObjSchema>
+<sourceObjName>ID_COMPRA_G2</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="FECHA_COMPRA" id="645EADE4-3084-674F-139F-44C3DF22C2F4">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>COMPRAS_G2</sourceObjSchema>
+<sourceObjName>FECHA_COMPRA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_CENTRO_ACOPIO" id="06C278B8-CC6D-6660-0130-02500FC3FF95">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>COMPRAS_G2</sourceObjSchema>
+<sourceObjName>ID_CENTRO_ACOPIO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_MINERO" id="D5FB3CF6-0FDF-EB43-8800-5097AA0D0048">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>COMPRAS_G2</sourceObjSchema>
+<sourceObjName>ID_MINERO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="81B25E66-D54E-4DE9-17A1-A495BCD547E4" referredColumn="ABC2D83E-3724-DCB9-468A-625EAE7081DA"/>
+</associations>
+</Column>
+<Column name="DESCUENTO_PEN" id="D5C6D747-94B9-E92E-065C-1C0709F33C4E">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>COMPRAS_G2</sourceObjSchema>
+<sourceObjName>DESCUENTO_PEN</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>14</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,14,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCUENTO_MANUAL_PEN" id="432C7199-B822-EA2F-9986-8AA38D7E0B8D">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>COMPRAS_G2</sourceObjSchema>
+<sourceObjName>DESCUENTO_MANUAL_PEN</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>14</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,14,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCUENTO_MOTIVO" id="E72BD969-794C-3B0D-2FE6-761C1B7B4E04">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>COMPRAS_G2</sourceObjSchema>
+<sourceObjName>DESCUENTO_MOTIVO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<commentInRDBMS><![CDATA[Motivo del descuento manual aplicado al pagar la compra]]></commentInRDBMS>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 BYTE</dataTypeSize>
+<ownDataTypeParameters>200 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="60A40B9A-2091-8ED8-39B4-6821B2332AEE" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="COMPRAS_G2_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008724</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EB1C62CC-24F0-B267-EFBE-2B10BBC9E0FD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="34D3E3E4-2704-0D55-D077-CDE42D5171C8" name="FK5D7H4YPL9CP9MIHC1EPRELYVN">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D5FB3CF6-0FDF-EB43-8800-5097AA0D0048"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_COMPRA_DESCUENTO" directorySegmentName="seg_0" id="F354C18F-7F36-1946-63C0-F44CC468A0D9">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>CK_COMPRA_DESCUENTO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<rule><![CDATA[
+    DESCUENTO_PEN >= 0 AND DESCUENTO_MANUAL_PEN >= 0 AND DESCUENTO_MANUAL_PEN <= DESCUENTO_PEN
+]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

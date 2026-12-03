@@ -1,0 +1,424 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="12142FE9-759F-4AD7-16F6-C0B710F651E1" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="MAYORISTA_RECEPCIONES">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>MAYORISTA_RECEPCIONES</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_RECEPCION" id="490ED878-68AF-376A-350C-E375C0130AF1">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>ID_RECEPCION</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="COMPRA_DIRECTA" id="A4F7AFC7-6312-0899-C5A6-0CF7EB35ABA7">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>COMPRA_DIRECTA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCUENTO" id="C1248A56-3C24-D407-89B2-4365A38D0E49">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>DESCUENTO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA" id="91F4179E-3517-DA97-7FF5-3A8BF9947DEE">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>FECHA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_CREACION" id="12469CDA-23AE-65D7-0C88-8CB344EF73CE">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>FECHA_CREACION</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_MINERO_DIRECTO" id="C8B5CC0F-8913-BDAD-4EF4-A296BE4A196E">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>ID_MINERO_DIRECTO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOMBRE_ACOPIADOR" id="E0E70EE4-085C-6CAA-6181-3A7A4B67DB8E">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>NOMBRE_ACOPIADOR</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>223 CHAR</dataTypeSize>
+<ownDataTypeParameters>223 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="REVISION_LEY" id="2D591DE0-2811-8B70-77B0-7976093F242C">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>REVISION_LEY</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ROJO_DOLAR" id="327E1F68-6786-4125-A294-5EBE404FAD06">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>ROJO_DOLAR</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ROJO_EXPORTACION" id="33195E0E-CE57-87FA-D799-6A28F87F4686">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>ROJO_EXPORTACION</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ROJO_ONZA" id="0FD70BDB-1FBD-155F-1EBB-C666CB151600">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>ROJO_ONZA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ROJO_PAGO_MATERIAL" id="EE3E2B64-FAB5-8587-E842-A0A67C52F70E">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>ROJO_PAGO_MATERIAL</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ROJO_PESO_FUNDIDO_G" id="2D3A6DF0-774D-AF1D-CF5D-C5EAC82EDCFF">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>ROJO_PESO_FUNDIDO_G</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>3</dataTypeScale>
+<ownDataTypeParameters>,10,3</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ROJO_PESO_SIN_FUNDIR_G" id="DD41373E-A522-522F-3924-59031332AF2F">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>ROJO_PESO_SIN_FUNDIR_G</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>3</dataTypeScale>
+<ownDataTypeParameters>,10,3</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TOTAL" id="3046BF99-EA72-2A4E-B40B-13D12923A5C7">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>TOTAL</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="VERDE_DOLAR" id="13650771-7F65-E945-FEAC-5D2900CC2381">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>VERDE_DOLAR</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="VERDE_EXPORTACION" id="2E276FB8-C703-7C66-5A47-D5E18E6593FC">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>VERDE_EXPORTACION</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="VERDE_ONZA" id="FC13CC16-6743-B50B-844D-5B80AC597C57">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>VERDE_ONZA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="VERDE_PAGO_MATERIAL" id="1E732D45-1037-C472-0633-527FA4D93CAB">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>VERDE_PAGO_MATERIAL</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="VERDE_PESO_FUNDIDO_G" id="2833FA38-5097-96EE-31FC-C4F96A4B7085">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>VERDE_PESO_FUNDIDO_G</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>3</dataTypeScale>
+<ownDataTypeParameters>,10,3</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="VERDE_PESO_SIN_FUNDIR_G" id="7CE3BF1D-78A5-06EB-5463-B0139F059A1F">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>VERDE_PESO_SIN_FUNDIR_G</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>3</dataTypeScale>
+<ownDataTypeParameters>,10,3</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_CENTRO_ACOPIO" id="21E54DDC-ED5F-5D88-0F3D-7E1D254799EA">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>ID_CENTRO_ACOPIO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7E0C3C41-A3C6-6C96-8681-EB364BF0CE43" referredColumn="21440BFC-901E-DFF7-D38E-2B080D50F892"/>
+</associations>
+</Column>
+<Column name="MONEDA_PAGO" id="10A1592A-F338-364C-E680-DC1AC49BEE3C">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>MONEDA_PAGO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>3 CHAR</dataTypeSize>
+<ownDataTypeParameters>3 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO_CAMBIO_PAGO" id="EDB97FEA-0E94-CF68-2776-63EEDEB3884A">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>TIPO_CAMBIO_PAGO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>4</dataTypeScale>
+<ownDataTypeParameters>,10,4</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TOTAL_PAGO_MONEDA" id="4A48BEE8-B5FB-E438-4B1E-56D8939EEAFF">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>MAYORISTA_RECEPCIONES</sourceObjSchema>
+<sourceObjName>TOTAL_PAGO_MONEDA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>18</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,18,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3135AF76-574A-B3A1-B8B3-E4F5E43A111D" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="MAYORISTA_RECEPCIONES_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008763</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="490ED878-68AF-376A-350C-E375C0130AF1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="500050A4-3D97-6721-95E4-9E100CDE3D6B" name="FKE5O0M0IA8WLUQHSE3K2NDHJDK">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="21E54DDC-ED5F-5D88-0F3D-7E1D254799EA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Figura 6. Diagrama de Secuencia: CU-05 Compra y Fundición en Acopio (G2)</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background-color: #ffffff;
+      padding: 25px 30px;
+      width: 1450px;
+      margin: 0 auto;
+      color: #1e293b;
+    }
+    .title {
+      font-size: 21px; font-weight: 700; color: #0f172a; margin-bottom: 20px;
+    }
+    svg {
+      width: 1390px; height: 960px; display: block;
+    }
+    .box-label {
+      font-size: 12px; font-weight: 600; fill: #1e293b; text-anchor: middle; dominant-baseline: central;
+    }
+    .role-label {
+      font-size: 10px; font-weight: 500; fill: #64748b; text-anchor: middle; dominant-baseline: central;
+    }
+    .msg-label {
+      font-size: 11px; font-weight: 500; fill: #0f172a; dominant-baseline: auto;
+    }
+    .return-msg {
+      font-size: 10.5px; font-weight: 500; fill: #0369a1; dominant-baseline: auto; font-style: italic;
+    }
+    .opt-label {
+      font-size: 11px; font-weight: 700; fill: #0284c7;
+    }
+  </style>
+</head>
+<body>
+  <div class="title">Figura 6. Diagrama de secuencia: CU-05 Registro de compra de mineral y pesaje en ventanilla de acopio (G2)</div>
+
+  <svg viewBox="0 0 1390 960" xmlns="http://www.w3.org/2000/svg">
+    <!-- DEFINICIÓN DE FLECHAS -->
+    <defs>
+      <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b" />
+      </marker>
+      <marker id="arrow-return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7" />
+      </marker>
+      <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d" />
+      </marker>
+    </defs>
+
+    <!-- CABECERAS DE PARTICIPANTES (X: 110, 310, 520, 740, 960, 1170, 1310) -->
+    <!-- 1. Acopiador -->
+    <rect x="40" y="20" width="140" height="48" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="110" y="38" class="box-label">:Acopiador G2</text>
+    <text x="110" y="54" class="role-label">&lt;&lt;Actor Ventanilla&gt;&gt;</text>
+
+    <!-- 2. UI Angular -->
+    <rect x="235" y="20" width="150" height="48" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="310" y="38" class="box-label">ui:VentanillaAcopio</text>
+    <text x="310" y="54" class="role-label">&lt;&lt;Boundary Angular&gt;&gt;</text>
+
+    <!-- 3. Controller -->
+    <rect x="445" y="20" width="150" height="48" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="520" y="38" class="box-label">api:AcopioController</text>
+    <text x="520" y="54" class="role-label">&lt;&lt;Control REST API&gt;&gt;</text>
+
+    <!-- 4. Reniec / Clima -->
+    <rect x="660" y="20" width="160" height="48" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="740" y="38" class="box-label">ext:ReniecClimaAdapter</text>
+    <text x="740" y="54" class="role-label">&lt;&lt;External Services&gt;&gt;</text>
+
+    <!-- 5. Service Impl -->
+    <rect x="880" y="20" width="160" height="48" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="960" y="38" class="box-label">srv:TransaccionG2Service</text>
+    <text x="960" y="54" class="role-label">&lt;&lt;Service Reglas Negocio&gt;&gt;</text>
+
+    <!-- 6. Oracle DB -->
+    <rect x="1095" y="20" width="150" height="48" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="1170" y="38" class="box-label">db:OracleBovedaDB</text>
+    <text x="1170" y="54" class="role-label">&lt;&lt;Entity &amp; Bóveda&gt;&gt;</text>
+
+    <!-- 7. Ticket -->
+    <rect x="1265" y="20" width="90" height="48" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="1310" y="38" class="box-label">:TicketPOS</text>
+    <text x="1310" y="54" class="role-label">&lt;&lt;Device&gt;&gt;</text>
+
+    <!-- LINEAS DE VIDA -->
+    <line x1="110" y1="68" x2="110" y2="920" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,5"/>
+    <line x1="310" y1="68" x2="310" y2="920" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,5"/>
+    <line x1="520" y1="68" x2="520" y2="920" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,5"/>
+    <line x1="740" y1="68" x2="740" y2="920" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,5"/>
+    <line x1="960" y1="68" x2="960" y2="920" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,5"/>
+    <line x1="1170" y1="68" x2="1170" y2="920" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,5"/>
+    <line x1="1310" y1="68" x2="1310" y2="920" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,5"/>
+
+    <!-- ACTIVACIONES -->
+    <rect x="105" y="100" width="10" height="780" fill="#e2e8f0" stroke="#64748b"/>
+    <rect x="305" y="105" width="10" height="760" fill="#e2e8f0" stroke="#64748b"/>
+    <rect x="515" y="175" width="10" height="660" fill="#e2e8f0" stroke="#64748b"/>
+    <rect x="735" y="185" width="10" height="90" fill="#e2e8f0" stroke="#64748b"/>
+    <rect x="955" y="380" width="10" height="420" fill="#e2e8f0" stroke="#64748b"/>
+    <rect x="1165" y="580" width="10" height="180" fill="#e2e8f0" stroke="#64748b"/>
+    <rect x="1305" y="810" width="10" height="50" fill="#e2e8f0" stroke="#64748b"/>
+
+    <!-- PASO 1: Consulta DNI Minero -->
+    <line x1="115" y1="115" x2="305" y2="115" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="130" y="108" class="msg-label">1: digitaDniMinero(dni)</text>
+
+    <line x1="315" y1="175" x2="515" y2="175" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="330" y="168" class="msg-label">2: GET /api/v1/acopio/mineros/{dni}</text>
+
+    <line x1="525" y1="195" x2="735" y2="195" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="540" y="188" class="msg-label">3: consultarIdentidad(dni)</text>
+
+    <line x1="735" y1="235" x2="525" y2="235" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,4" marker-end="url(#arrow-return)"/>
+    <text x="550" y="228" class="return-msg">4: datosMinero(nombres, apellidos, estado)</text>
+
+    <line x1="515" y1="260" x2="315" y2="260" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,4" marker-end="url(#arrow-return)"/>
+    <text x="335" y="253" class="return-msg">5: 200 OK: autocompletaFichaMinero()</text>
+
+    <!-- PASO 2: Consulta Clima y Cotización Spot Diaria -->
+    <line x1="315" y1="290" x2="515" y2="290" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="330" y="283" class="msg-label">6: GET /api/v1/acopio/parametros-vigentes</text>
+
+    <line x1="515" y1="320" x2="315" y2="320" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,4" marker-end="url(#arrow-return)"/>
+    <text x="335" y="313" class="return-msg">7: 200 OK: {precioBaseGramo, mermaRojo, mermaVerde, tempClima}</text>
+
+    <!-- PASO 3: Registro de Pesaje Físico y Fundición -->
+    <line x1="115" y1="360" x2="305" y2="360" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="130" y="353" class="msg-label">8: ingresarPesaje(pesoSinFundir, pesoFundido, tipoOro)</text>
+
+    <line x1="315" y1="380" x2="515" y2="380" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="330" y="373" class="msg-label">9: POST /api/v1/acopio/transacciones (CompraRequest)</text>
+
+    <line x1="525" y1="405" x2="955" y2="405" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="545" y="398" class="msg-label">10: registrarCompraVentanilla(dto)</text>
+
+    <!-- Auto-llamadas: Cálculo de Merma y Valorización -->
+    <path d="M 965 430 L 1025 430 L 1025 460 L 965 460" fill="none" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="1035" y="448" class="msg-label">11: calcularMermaYPesosNetos()</text>
+
+    <path d="M 965 480 L 1025 480 L 1025 510 L 965 510" fill="none" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="1035" y="498" class="msg-label">12: calcularTotalPagar(gramosNetos, precioGramo)</text>
+
+    <!-- Persistencia en Base de Datos Oracle y Bloqueo de Bóveda -->
+    <line x1="965" y1="585" x2="1165" y2="585" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="980" y="578" class="msg-label">13: INSERT INTO TRANSACCIONES_G2 (id, minero, gramos, total_pen)</text>
+
+    <line x1="965" y1="630" x2="1165" y2="630" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="980" y="623" class="msg-label">14: UPDATE LOTES_BOVEDA SET gramos_disp = gramos_disp + pesoFundido</text>
+
+    <line x1="1165" y1="690" x2="965" y2="690" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,4" marker-end="url(#arrow-return)"/>
+    <text x="1010" y="683" class="return-msg">15: confirmacionPersistencia(idTransaccion, numRecibo)</text>
+
+    <!-- Retorno al Controller y Frontend -->
+    <line x1="955" y1="735" x2="525" y2="735" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,4" marker-end="url(#arrow-return)"/>
+    <text x="560" y="728" class="return-msg">16: CompraRegistradaDTO(id, total, gramos, estado)</text>
+
+    <line x1="515" y1="770" x2="315" y2="770" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,4" marker-end="url(#arrow-return)"/>
+    <text x="335" y="763" class="return-msg">17: 201 Created: {idTransaccion, comprobanteImpreso: true}</text>
+
+    <!-- Impresión de Ticket Térmico -->
+    <line x1="315" y1="815" x2="1305" y2="815" stroke="#15803d" stroke-width="1.5" marker-end="url(#arrow-green)"/>
+    <text x="350" y="808" class="msg-label" style="fill: #15803d; font-weight: 700;">18: imprimirTicketTermico(reciboVentanilla)</text>
+
+    <line x1="305" y1="850" x2="115" y2="850" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,4" marker-end="url(#arrow-return)"/>
+    <text x="135" y="843" class="return-msg">19: entregaTicketFisicoYConfirmacionPago()</text>
+  </svg>
+</body>
+</html>

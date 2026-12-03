@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="sdcw" id="DFE19B95-53B6-A14B-73EC-533491EB77D6" version="3.5">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-17 20:47:23 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>DFE19B95-53B6-A14B-73EC-533491EB77D6</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="FB77ABFF-552F-48B1-7631-7DB67F938B17">
+<designStoragePath>E:\</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>

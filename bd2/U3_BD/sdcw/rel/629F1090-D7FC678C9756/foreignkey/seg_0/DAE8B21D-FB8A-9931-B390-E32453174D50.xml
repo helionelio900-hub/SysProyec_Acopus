@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="DAE8B21D-FB8A-9931-B390-E32453174D50" containerWithKeyObject="A1FC098D-1FEF-95AA-349D-59C82862CD57" localFKIndex="BDEA05DE-5E2B-F464-9F2F-43E8CF5580D2" name="SYS_C008865">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008865</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<referredTableLongName>BOMERP_APP.REG_PONDERACION</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>DA94122E-9204-A22D-ABC6-DE3F43F0B5D8</referredTableID>
+<keyObject>89AF3C74-80B1-FD16-7D01-67B43FE171BE</keyObject>
+<referredKeyID>89AF3C74-80B1-FD16-7D01-67B43FE171BE</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_REGISTRO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

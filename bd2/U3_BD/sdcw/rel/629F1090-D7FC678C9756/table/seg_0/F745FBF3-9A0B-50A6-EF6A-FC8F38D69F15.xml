@@ -1,0 +1,109 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F745FBF3-9A0B-50A6-EF6A-FC8F38D69F15" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="RECEPCION_ACUMULADA">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>RECEPCION_ACUMULADA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_ORIGEN" id="9914F113-9C20-5A7E-7756-C7A2C735EA7D">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>RECEPCION_ACUMULADA</sourceObjSchema>
+<sourceObjName>ID_ORIGEN</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E914AAF8-00EC-898D-BA45-92652AB4335C" referredColumn="490ED878-68AF-376A-350C-E375C0130AF1"/>
+</associations>
+</Column>
+<Column name="ID_ACUMULADA" id="24075DEA-B6AD-8BAF-B280-149D0732535E">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>RECEPCION_ACUMULADA</sourceObjSchema>
+<sourceObjName>ID_ACUMULADA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:28 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>19</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,19,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E0001BA5-CE69-E967-A447-E0AC477B3D91" referredColumn="490ED878-68AF-376A-350C-E375C0130AF1"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="14868264-9054-44FE-7D4D-73A5896967D9" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="RECEPCION_ACUMULADA_PK">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>SYS_C008850</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9914F113-9C20-5A7E-7756-C7A2C735EA7D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0CB17CF5-3803-52C7-AEC1-FC4465D97C56" schemaObject="2D573E98-A508-5C16-22C7-B818E469FAC9" name="IX_RAC_DESTINO">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>IX_RAC_DESTINO</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:29 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="24075DEA-B6AD-8BAF-B280-149D0732535E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3190D538-169E-1CB4-91F4-52EF6DEFF253" name="FK_RAC_DESTINO">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="24075DEA-B6AD-8BAF-B280-149D0732535E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1C7D1ADC-B17F-53B0-F2C9-EA21FC101470" name="FK_RAC_ORIGEN">
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9914F113-9C20-5A7E-7756-C7A2C735EA7D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_RAC_DISTINTA" directorySegmentName="seg_0" id="9A91AC6E-4A75-1D5B-EBBD-F09E4C927DD9">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>CK_RAC_DISTINTA</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<rule><![CDATA[ID_ORIGEN <> ID_ACUMULADA]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="0CDD7CF8-0A10-F207-B53E-2B2998628E10" containerWithKeyObject="0B1888EF-CCF7-56FF-4CAB-1AA48B30324B" localFKIndex="A32501AD-C37B-5642-5253-40680119BC0E" name="FK9O4AR26HWGK8KEW2Y9EQ85X50">
+<sourceConnName>DOCKER_SITRA</sourceConnName>
+<sourceObjSchema>BOMERP_APP</sourceObjSchema>
+<sourceObjName>FK9O4AR26HWGK8KEW2Y9EQ85X50</sourceObjName>
+<createdBy>Paul</createdBy>
+<createdTime>2026-11-19 08:06:33 UTC</createdTime>
+<ownerDesignName>sdcw</ownerDesignName>
+<referredTableLongName>BOMERP_APP.COMPRAS_G2</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>4A38532E-EBBA-8BAF-39E7-DC7850DAA3D3</referredTableID>
+<keyObject>60A40B9A-2091-8ED8-39B4-6821B2332AEE</keyObject>
+<referredKeyID>60A40B9A-2091-8ED8-39B4-6821B2332AEE</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>ID_COMPRA_G2</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
